@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/00idjzto2f4dn.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","style"]
+:HL["/assets/img/andori.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"faq","h":64,"c":"$Q2"}]]
+0:{"b":"rlBUVKGtR1_j1u7rLsTHp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
