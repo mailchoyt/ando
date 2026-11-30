@@ -45,13 +45,13 @@
 
 </x-if>
 a:X
-1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/242kvlsdknfjw.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6","$L7","$L8",[]]}]]}],"p":"$@9","v":null,"s":"$a"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@b","u":"$@c","b":"PqV02vvGhRsnXJD6HDRVT"}
-d:"/_next/static/chunks/28rm0pfcz6t_-.js"
+1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2ztczyk5w6_px.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6","$L7","$L8",[]]}]]}],"p":"$@9","v":null,"s":"$a"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@b","u":"$@c","b":"Mcp6mSkPD4gmaHJ2gu7Ob"}
+d:"/_next/static/chunks/0czf_9fgh9d3z.js"
 e:I[39756,["$d"],"default"]
 f:I[37457,["$d"],"default"]
 17:"$Sreact.suspense"
-18:"/_next/static/chunks/242kvlsdknfjw.js"
+18:"/_next/static/chunks/2ztczyk5w6_px.js"
 19:I[57585,["$d","$18"],"default"]
 10:T25da,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
@@ -175,7 +175,7 @@ c:true
 14:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.ANDO={\"base\":\"/\",\"page\":\"notfound\"};"}}]
 15:["$","script",null,{"src":"/assets/js/site.js","defer":true}]
 1f:"/_next/static/chunks/0-ws2jq9p91qz.js"
-20:"/_next/static/chunks/0dml686n05m3c.js"
+20:"/_next/static/chunks/14nmza_s6o7vs.js"
 21:I[22016,["$d","$1f","$20"],""]
 a:300
 1b:["$","$L21","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]
