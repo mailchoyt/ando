@@ -5,7 +5,7 @@
 5:I[39756,["$2"],"default"]
 6:I[37457,["$2"],"default"]
 13:I[68027,["$2"],"default",1]
-:HL["/_next/static/chunks/00idjzto2f4dn.css","style"]
+:HL["/_next/static/chunks/3v920mnju2h6x.css","style"]
 :HL["/_next/static/chunks/35z28w8rgrmgt.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","style"]
 7:T25da,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
@@ -56,10 +56,10 @@
 f:X
 10:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L11","p":false,"v":null}}]]
 d:[["children",{"s":"guide","h":512,"d":{"r":"$Le","p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/00idjzto2f4dn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/28rm0pfcz6t_-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$7"}}],"$L8","$L9","$La","$Lb","$Lc",[]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":"$L12","p":false,"v":null}},"m":"$undefined","G":["$13",["$L14"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"rlBUVKGtR1_j1u7rLsTHp"}
+0:{"P":null,"c":["","guide",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3v920mnju2h6x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/28rm0pfcz6t_-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$7"}}],"$L8","$L9","$La","$Lb","$Lc",[]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":"$L12","p":false,"v":null}},"m":"$undefined","G":["$13",["$L14"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PqV02vvGhRsnXJD6HDRVT"}
 1a:"$Sreact.suspense"
 1b:"/_next/static/chunks/0-ws2jq9p91qz.js"
-1c:"/_next/static/chunks/1east43_5rqzm.js"
+1c:"/_next/static/chunks/0bnxr423bhe40.js"
 1d:I[57585,["$2","$1b","$1c"],"default"]
 28:"ViewportBoundary"
 29:I[97367,["$2"],"$28"]
@@ -151,7 +151,7 @@ e:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children
 </x-if>
 11:["$","$1","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1e"}}],"$L1f","$L20","$L21","$L22","$L23",[]]}],["$L24","$L25","$L26"],"$L27"]}]
 12:["$","$1","h",{"children":[null,["$","$L29",null,{"children":"$L2a"}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":"$L2d"}]}],null]}],null]}]
-14:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/00idjzto2f4dn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3v920mnju2h6x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 2e:I[22016,["$2","$1b","$1c"],""]
 2f:I[57783,["$2","$1b","$1c"],"default"]
 34:I[97367,["$2"],"OutletBoundary"]
@@ -198,7 +198,7 @@ f:C
 23:["$","script",null,{"src":"/assets/js/site.js","defer":true}]
 24:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/35z28w8rgrmgt.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 25:["$","script","script-0",{"src":"/_next/static/chunks/0-ws2jq9p91qz.js","async":true,"nonce":"$undefined"}]
-26:["$","script","script-1",{"src":"/_next/static/chunks/1east43_5rqzm.js","async":true,"nonce":"$undefined"}]
+26:["$","script","script-1",{"src":"/_next/static/chunks/0bnxr423bhe40.js","async":true,"nonce":"$undefined"}]
 27:["$","$L34",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
 30:["$","div",null,{"className":"P1C7Yq_actions","children":["$","$L2e",null,{"href":"/amenities/","hrefLang":"ko","children":"Nearby shops and clinics (Korean)"}]}]
 31:["$","section",null,{"id":"contact","className":"P1C7Yq_card","aria-labelledby":"contact-heading","children":[["$","h3",null,{"id":"contact-heading","children":"Address and contact"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","address",null,{"children":["65 Andohaebyeon-gil, Nam-myeon, Yeosu-si, Jeollanam-do, South Korea",["$","br",null,{}],["$","span",null,{"lang":"ko","children":"전라남도 여수시 남면 안도해변길 65"}]]}],["$","p",null,{"children":["For fire or medical emergencies in South Korea, call ",["$","a",null,{"href":"tel:119","children":"119"}],"."]}],["$","div",null,{"className":"P1C7Yq_actions","children":[["$","a",null,{"href":"tel:+82616626664","children":"Campground +82 61-662-6664"}],["$","a",null,{"href":"https://map.naver.com/p/entry/place/1255720076","children":"Open in Naver Map"}]]}]]}]]}]

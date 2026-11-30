@@ -5,7 +5,7 @@
 5:I[39756,["$2"],"default"]
 6:I[37457,["$2"],"default"]
 15:I[68027,["$2"],"default",1]
-:HL["/_next/static/chunks/00idjzto2f4dn.css","style"]
+:HL["/_next/static/chunks/3v920mnju2h6x.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","style"]
 7:T25da,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
@@ -56,9 +56,9 @@
 12:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L13","p":false,"v":null}}]]
 f:[["children",{"s":"terms","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12"}]]
 d:[["children",{"s":"(member)","h":512,"d":{"r":"$Le","p":false,"v":null},"c":"$Qf"}]]
-0:{"P":null,"c":["","terms",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/00idjzto2f4dn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/28rm0pfcz6t_-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$7"}}],"$L8","$L9","$La","$Lb","$Lc",[]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":"$L14","p":false,"v":null}},"m":"$undefined","G":["$15",["$L16"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"rlBUVKGtR1_j1u7rLsTHp"}
+0:{"P":null,"c":["","terms",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3v920mnju2h6x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/28rm0pfcz6t_-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$7"}}],"$L8","$L9","$La","$Lb","$Lc",[]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":"$L14","p":false,"v":null}},"m":"$undefined","G":["$15",["$L16"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PqV02vvGhRsnXJD6HDRVT"}
 1c:"$Sreact.suspense"
-1d:"/_next/static/chunks/3p62h21zpyp7j.js"
+1d:"/_next/static/chunks/242kvlsdknfjw.js"
 1e:I[57585,["$2","$1d"],"default"]
 25:"/_next/static/chunks/15pb9ohl-nqcu.js"
 26:I[30144,["$2","$1d","$25"],"default"]
@@ -150,13 +150,13 @@ c:["$","script",null,{"src":"/assets/js/site.js","defer":true}]
 </div>
 
 </x-if>
-e:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/3p62h21zpyp7j.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1f"}}],"$L20","$L21","$L22","$L23","$L24",[]]}]]}]
+e:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/242kvlsdknfjw.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1f"}}],"$L20","$L21","$L22","$L23","$L24",[]]}]]}]
 10:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 13:["$","$1","c",{"children":[["$","$L26",null,{"kind":"service","title":"이용약관"}],[["$","script","script-0",{"src":"/_next/static/chunks/15pb9ohl-nqcu.js","async":true,"nonce":"$undefined"}]],["$","$L27",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]]}]
 14:["$","$1","h",{"children":[null,["$","$L2a",null,{"children":"$L2b"}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L2e"}]}],null]}],null]}]
-16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/00idjzto2f4dn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3v920mnju2h6x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 2f:"/_next/static/chunks/0-ws2jq9p91qz.js"
-30:"/_next/static/chunks/36jw5radw8xrc.js"
+30:"/_next/static/chunks/0dml686n05m3c.js"
 31:I[22016,["$2","$2f","$30"],""]
 11:C
 18:["$","$L31","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]

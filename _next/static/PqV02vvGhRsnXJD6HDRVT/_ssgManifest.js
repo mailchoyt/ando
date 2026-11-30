@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Flogin\u002Fsocial\u002F[provider]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
