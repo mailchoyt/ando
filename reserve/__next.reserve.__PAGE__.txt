@@ -1,13 +1,13 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0czf_9fgh9d3z.js"
+3:"/_next/static/chunks/02y-bb7ogbrey.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
-13:"ViewportBoundary"
-14:I[97367,["$3"],"$13"]
-15:"MetadataBoundary"
-16:I[97367,["$3"],"$15"]
-17:"$Sreact.suspense"
-18:I[27201,["$3"],"IconMark"]
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:"$Sreact.suspense"
+17:I[27201,["$3"],"IconMark"]
 7:X
 7:C
 8:X
@@ -56,13 +56,14 @@ a:T2621,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: 
 </div>
 
 </x-if>
-9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$a"}}],"$Lb","$Lc","$Ld","$Le","$Lf",[]]}],["$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$a"}}],"$Lb","$Lc","$Ld",[]]}],["$Le","$Lf"],"$L10"]}],"p":"$@11","v":null,"s":"$8"}}]]
 1:[["children",{"s":"reserve","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"예약 안내 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"예약 순서와 예약 전에 확인할 내용을 안내합니다. 예약은 네이버 예약에서 받습니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/reserve/"}],["$","meta","4",{"property":"og:title","content":"예약 안내 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"예약 순서와 예약 전에 확인할 내용을 안내합니다. 예약은 네이버 예약에서 받습니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/reserve/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"예약 안내 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"예약 순서와 예약 전에 확인할 내용을 안내합니다. 예약은 네이버 예약에서 받습니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L18","24",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$8"}},"a":"$@1a","u":"$@1b","b":"Mcp6mSkPD4gmaHJ2gu7Ob"}
-1e:"/_next/static/chunks/2ztczyk5w6_px.js"
-1f:I[57585,["$3","$1e"],"default"]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"예약 안내 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"예약 순서와 예약 전에 확인할 내용을 안내합니다. 예약은 네이버 예약에서 받습니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/reserve/"}],["$","meta","4",{"property":"og:title","content":"예약 안내 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"예약 순서와 예약 전에 확인할 내용을 안내합니다. 예약은 네이버 예약에서 받습니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/reserve/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"예약 안내 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"예약 순서와 예약 전에 확인할 내용을 안내합니다. 예약은 네이버 예약에서 받습니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L17","24",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$8"}},"a":"$@19","u":"$@1a","b":"sfB_wxg_3CUp02JzvLWOA"}
+1d:"/_next/static/chunks/0-ws2jq9p91qz.js"
+1e:"/_next/static/chunks/36_56075m8e7b.js"
+1f:I[57585,["$3","$1d","$1e"],"default"]
 20:I[97367,["$3"],"OutletBoundary"]
-1c:T5297,<!-- 파일명: reserve.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+1b:T5297,<!-- 파일명: reserve.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 하늘: 페이지 제목 -->
 <div id="top" style="background:#BFE6FF;position:relative">
 <div aria-hidden="true" style="height:94px"></div>
@@ -155,8 +156,8 @@ a:T2621,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: 
 
 </div>
 </div>
-b:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1c"}}]}]
-1d:T5479,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+b:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1b"}}]}]
+1c:T5479,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -188,17 +189,16 @@ b:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null
 <a href="#top" aria-label="맨 위로 가기" style="pointer-events:auto;position:absolute;right:25px;bottom:25px;width:54px;height:54px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#FFD54F;box-shadow:4px 4px 0 #1D2B4F;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 </div>
 </div>
-c:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1d"}}]
-d:["$","$17",null,{"children":["$","$L1f",null,{}]}]
-e:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.ANDO={\"base\":\"/\",\"page\":\"reserve\"};"}}]
-f:["$","script",null,{"src":"/assets/js/site.js","defer":true}]
-10:["$","script","script-0",{"src":"/_next/static/chunks/2ztczyk5w6_px.js","async":true}]
-11:["$","$L20",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
-1b:true
+c:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1c"}}]
+d:["$","$16",null,{"children":["$","$L1f",null,{"page":"reserve"}]}]
+e:["$","script","script-0",{"src":"/_next/static/chunks/0-ws2jq9p91qz.js","async":true}]
+f:["$","script","script-1",{"src":"/_next/static/chunks/36_56075m8e7b.js","async":true}]
+10:["$","$L20",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+1a:true
 8:300
 21:null
 8:C
-1a:0
+19:0
 6:"$undefined"
-19:"$undefined"
-12:"$undefined"
+18:"$undefined"
+11:"$undefined"

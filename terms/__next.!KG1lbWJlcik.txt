@@ -44,16 +44,17 @@
 </div>
 
 </x-if>
-a:X
-1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2ztczyk5w6_px.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6","$L7","$L8",[]]}]]}],"p":"$@9","v":null,"s":"$a"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@b","u":"$@c","b":"Mcp6mSkPD4gmaHJ2gu7Ob"}
-d:"/_next/static/chunks/0czf_9fgh9d3z.js"
-e:I[39756,["$d"],"default"]
-f:I[37457,["$d"],"default"]
-17:"$Sreact.suspense"
-18:"/_next/static/chunks/2ztczyk5w6_px.js"
-19:I[57585,["$d","$18"],"default"]
-10:T25da,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+8:X
+1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0-ws2jq9p91qz.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/36_56075m8e7b.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6",[]]}]]}],"p":"$@7","v":null,"s":"$8"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@9","u":"$@a","b":"sfB_wxg_3CUp02JzvLWOA"}
+b:"/_next/static/chunks/02y-bb7ogbrey.js"
+c:I[39756,["$b"],"default"]
+d:I[37457,["$b"],"default"]
+13:"$Sreact.suspense"
+14:"/_next/static/chunks/0-ws2jq9p91qz.js"
+15:"/_next/static/chunks/36_56075m8e7b.js"
+16:I[57585,["$b","$14","$15"],"default"]
+e:T25da,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
 <div style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
 <!-- 공통 상단 메뉴: 넓은 화면은 가로 메뉴, 좁은 화면은 메뉴 단추 -->
@@ -98,8 +99,8 @@ f:I[37457,["$d"],"default"]
 </div>
 
 </x-if>
-4:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","div",null,{"className":"app in-site","children":["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}],"notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$10"}}],"$L11","$L12","$L13","$L14","$L15",[]]}],[]]}]}]}]
-16:T5479,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+4:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","div",null,{"className":"app in-site","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$e"}}],"$Lf","$L10","$L11",[]]}],[]]}]}]}]
+12:T5479,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -131,14 +132,12 @@ f:I[37457,["$d"],"default"]
 <a href="#top" aria-label="맨 위로 가기" style="pointer-events:auto;position:absolute;right:25px;bottom:25px;width:54px;height:54px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#FFD54F;box-shadow:4px 4px 0 #1D2B4F;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 </div>
 </div>
-5:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$16"}}]
-6:["$","$17",null,{"children":["$","$L19",null,{}]}]
-7:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.ANDO={\"base\":\"/\",\"page\":\"app\"};"}}]
-8:["$","script",null,{"src":"/assets/js/site.js","defer":true}]
-c:true
+5:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$12"}}]
+6:["$","$13",null,{"children":["$","$L16",null,{"page":"app"}]}]
+a:true
 :HL["/assets/img/andori.png","image"]
-1a:T529,<path transform="translate(40 40) scale(1)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(240 26) scale(0.7)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="5.714285714285714" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 70 q7 -7 14 0 q7 -7 14 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(200 150) rotate(-20) scale(1)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-8" cy="-2" r="1.8" fill="#1D2B4F"/></g><path d="M270 170 L272.1 137 Q277 108.8 299.4 110 Q324.6 111.2 335.8 140 L340 170 Z" fill="#A5DB8B" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 170 Q272.8 126 291 128 Q319 122 348 170 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>11:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"app in-site","children":[["$","header",null,{"className":"site-hero","data-ground":"sea","children":[["$","div",null,{"className":"site-hero-sky","children":["$","div",null,{"className":"site-hero-inner","children":[["$","div",null,{"className":"site-hero-copy","children":[["$","span",null,{"className":"site-hero-eyebrow","children":"안내"}],["$","h1",null,{"className":"site-hero-title","children":"페이지를 찾을 수 없습니다"}],["$","p",null,{"className":"site-hero-lead","children":"주소가 바뀌었거나 없는 페이지입니다. 아래에서 가고 싶은 곳을 골라 주세요."}],"$undefined","$undefined"]}],["$","div",null,{"className":"site-hero-deco","aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 340 170","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$1a"}}]}]]}]}],[["$","div",null,{"className":"site-hero-sea","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-70 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-70 Z","fill":"#62C8EC","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}],["$","div",null,{"className":"site-hero-ground","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-105 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-105 Z","fill":"#FBE4AE","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}]]]}],["$","div",null,{"className":"wrap page-title-body","children":["$","section",null,{"className":"error-panel","role":"alert","aria-labelledby":"error-panel-title","children":[["$","img",null,{"src":"/assets/img/andori.png","alt":"","width":112,"height":146}],["$","div",null,{"className":"error-panel-copy","children":[["$","h2",null,{"id":"error-panel-title","children":"길을 잃었나 봐요"}],["$","p",null,{"children":"안도리가 길을 안내해 드릴게요. 처음 화면이나 사이트맵에서 다시 찾아 보세요."}],["$","div",null,{"className":"error-panel-actions","children":["$L1b","$L1c","$L1d"]}]]}]]}]}]]}]}]
-1e:T5479,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+17:T529,<path transform="translate(40 40) scale(1)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(240 26) scale(0.7)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="5.714285714285714" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 70 q7 -7 14 0 q7 -7 14 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(200 150) rotate(-20) scale(1)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-8" cy="-2" r="1.8" fill="#1D2B4F"/></g><path d="M270 170 L272.1 137 Q277 108.8 299.4 110 Q324.6 111.2 335.8 140 L340 170 Z" fill="#A5DB8B" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 170 Q272.8 126 291 128 Q319 122 348 170 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>f:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"app in-site","children":[["$","header",null,{"className":"site-hero","data-ground":"sea","children":[["$","div",null,{"className":"site-hero-sky","children":["$","div",null,{"className":"site-hero-inner","children":[["$","div",null,{"className":"site-hero-copy","children":[["$","span",null,{"className":"site-hero-eyebrow","children":"안내"}],["$","h1",null,{"className":"site-hero-title","children":"페이지를 찾을 수 없습니다"}],["$","p",null,{"className":"site-hero-lead","children":"주소가 바뀌었거나 없는 페이지입니다. 아래에서 가고 싶은 곳을 골라 주세요."}],"$undefined","$undefined"]}],["$","div",null,{"className":"site-hero-deco","aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 340 170","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$17"}}]}]]}]}],[["$","div",null,{"className":"site-hero-sea","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-70 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-70 Z","fill":"#62C8EC","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}],["$","div",null,{"className":"site-hero-ground","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-105 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-105 Z","fill":"#FBE4AE","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}]]]}],["$","div",null,{"className":"wrap page-title-body","children":["$","section",null,{"className":"error-panel","role":"alert","aria-labelledby":"error-panel-title","children":[["$","img",null,{"src":"/assets/img/andori.png","alt":"","width":112,"height":146}],["$","div",null,{"className":"error-panel-copy","children":[["$","h2",null,{"id":"error-panel-title","children":"길을 잃었나 봐요"}],["$","p",null,{"children":"안도리가 길을 안내해 드릴게요. 처음 화면이나 사이트맵에서 다시 찾아 보세요."}],["$","div",null,{"className":"error-panel-actions","children":["$L18","$L19","$L1a"]}]]}]]}]}]]}]}]
+1b:T5479,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -170,17 +169,15 @@ c:true
 <a href="#top" aria-label="맨 위로 가기" style="pointer-events:auto;position:absolute;right:25px;bottom:25px;width:54px;height:54px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#FFD54F;box-shadow:4px 4px 0 #1D2B4F;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 </div>
 </div>
-12:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1e"}}]
-13:["$","$17",null,{"children":["$","$L19",null,{}]}]
-14:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.ANDO={\"base\":\"/\",\"page\":\"notfound\"};"}}]
-15:["$","script",null,{"src":"/assets/js/site.js","defer":true}]
-1f:"/_next/static/chunks/0-ws2jq9p91qz.js"
-20:"/_next/static/chunks/14nmza_s6o7vs.js"
-21:I[22016,["$d","$1f","$20"],""]
-a:300
-1b:["$","$L21","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]
-1c:["$","$L21","/sitemap/",{"href":"/sitemap/","children":"사이트맵 보기"}]
-1d:["$","$L21","/faq/",{"href":"/faq/","children":"자주 묻는 질문"}]
-a:C
-b:0
-9:"$undefined"
+10:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1b"}}]
+11:["$","$13",null,{"children":["$","$L16",null,{"page":"notfound"}]}]
+1c:"/_next/static/chunks/0kbsee1i7lg6a.js"
+1d:"/_next/static/chunks/2dxs_ixcx9vql.js"
+1e:I[22016,["$b","$1c","$1d"],""]
+8:300
+18:["$","$L1e","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]
+19:["$","$L1e","/sitemap/",{"href":"/sitemap/","children":"사이트맵 보기"}]
+1a:["$","$L1e","/faq/",{"href":"/faq/","children":"자주 묻는 질문"}]
+8:C
+9:0
+7:"$undefined"
