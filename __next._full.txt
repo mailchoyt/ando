@@ -55,10 +55,10 @@
 
 </x-if>
 d:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Le","p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2dfl0qkvbtrxx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nohh3uxf_1uf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$9"}}],"$La","$Lb","$Lc",[]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":"$Lf","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"29RCbpUfskB3xCRwnRMXf"}
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2dfl0qkvbtrxx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nohh3uxf_1uf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$9"}}],"$La","$Lb","$Lc",[]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":"$Lf","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"HAAJz7i2AaAeIF7MaVJWK"}
 17:"$Sreact.suspense"
 18:"/_next/static/chunks/2t3gm5oo9je8u.js"
-19:"/_next/static/chunks/3d2wj8x1_no5r.js"
+19:"/_next/static/chunks/0rpmeq6s3hulq.js"
 1a:I[57585,["$2","$18","$19"],"default"]
 23:"ViewportBoundary"
 24:I[97367,["$2"],"$23"]
@@ -149,14 +149,14 @@ e:["$","$1","c",{"children":[[["$","div",null,{"className":"site-root","children
 f:["$","$1","h",{"children":[null,["$","$L24",null,{"children":"$L25"}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L28"}]}],null]}],null]}]
 11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2dfl0qkvbtrxx.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 29:"/_next/static/chunks/1aeao4k50sn96.js"
-2a:"/_next/static/chunks/2zpjn7uwo4esi.js"
+2a:"/_next/static/chunks/0nidl--ncaegs.js"
 2b:I[22016,["$2","$29","$2a"],""]
 2e:I[47820,["$2","$18","$19"],"default"]
 2f:I[97367,["$2"],"OutletBoundary"]
 13:["$","$L2b","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]
 14:["$","$L2b","/sitemap/",{"href":"/sitemap/","className":"$undefined","children":"사이트맵 보기"}]
 15:["$","$L2b","/faq/",{"href":"/faq/","className":"$undefined","children":"자주 묻는 질문"}]
-2c:T18674,<!-- 파일명: main.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+2c:T1868f,<!-- 파일명: main.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 1. 먼바다 (하늘 + 깊은 바다) -->
 <div id="top" style="background:#2E8FD0;position:relative;overflow:hidden">
 
@@ -596,7 +596,7 @@ f:["$","$1","h",{"children":[null,["$","$L24",null,{"children":"$L25"}],["$","$L
 <div style="display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between">
 <p style="flex:1 1 360px;min-width:0;margin:0;font-size:17px;line-height:1.7">배 시간은 계절과 날씨에 따라 달라집니다. 승선권과 차량 선적의 예매 가능 여부는 항로와 날짜에 따라 달라집니다. 출발 전에 선사에 확인해 주세요.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px">
-<a href="https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship" target="_blank" rel="noopener" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:19px;color:#1D2B4F;background:#FFD54F;border:3px solid #1D2B4F;box-shadow:5px 5px 0 #1D2B4F;text-decoration:none;padding:12px 24px;border-radius:999px">배 시간표 확인하기</a>
+<a href="http://company.haewoon.co.kr/CompanySite/View.aspx?CompanyID=9214&amp;MenuCode=53" target="_blank" rel="noopener noreferrer" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:19px;color:#1D2B4F;background:#FFD54F;border:3px solid #1D2B4F;box-shadow:5px 5px 0 #1D2B4F;text-decoration:none;padding:12px 24px;border-radius:999px">한림해운 배 시간표</a>
 <a href="tel:0616668092" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:19px;color:#1D2B4F;background:#ffffff;border:3px solid #1D2B4F;box-shadow:5px 5px 0 #1D2B4F;text-decoration:none;padding:12px 24px;border-radius:999px">한림해운 061-666-8092</a>
 </div>
 </div>
@@ -822,7 +822,7 @@ f:["$","$1","h",{"children":[null,["$","$L24",null,{"children":"$L25"}],["$","$L
 1e:["$","$17",null,{"children":["$","$L1a",null,{"page":"main"}]}]
 1f:["$","$L2e",null,{}]
 20:["$","script","script-0",{"src":"/_next/static/chunks/2t3gm5oo9je8u.js","async":true,"nonce":"$undefined"}]
-21:["$","script","script-1",{"src":"/_next/static/chunks/3d2wj8x1_no5r.js","async":true,"nonce":"$undefined"}]
+21:["$","script","script-1",{"src":"/_next/static/chunks/0rpmeq6s3hulq.js","async":true,"nonce":"$undefined"}]
 22:["$","$L2f",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@30"}]}]
 25:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]
 28:[["$","title","0",{"children":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","1",{"name":"description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/"}],["$","meta","4",{"property":"og:title","content":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","5",{"property":"og:description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L31","24",{}]]
