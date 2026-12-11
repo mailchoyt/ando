@@ -1,5 +1,5 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/1nohh3uxf_1uf.js"
+3:"/_next/static/chunks/2dy8k08wzjv1q.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
 14:"ViewportBoundary"
@@ -11,7 +11,7 @@
 7:X
 7:C
 8:X
-c:T2621,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+c:T2b9f,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
 <div style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
 <!-- 공통 상단 메뉴: 넓은 화면은 가로 메뉴, 좁은 화면은 메뉴 단추 -->
@@ -42,7 +42,7 @@ c:T2621,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: 
 <!-- 모바일 메뉴: 열면 화면 전체를 덮음. 넓은 화면에서는 너비가 0이 되어 보이지 않음 -->
 <div style="position:absolute;left:0;right:0;top:0;bottom:0;z-index:45;pointer-events:none">
 <div style="position:sticky;top:0;height:0">
-<div style="pointer-events:auto;position:absolute;left:0;top:0;width:clamp(0px, (1200px - 100%) * 9999, 100%);height:100dvh;overflow:hidden;background:#FFF8E7;display:flex;flex-direction:column;font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em">
+<div style="pointer-events:auto;position:absolute;left:0;top:0;width:clamp(0px, (1200px - 100%) * 9999, 100%);height:100dvh;overflow:hidden;background:#FFF8E7;display:flex;flex-direction:column;font-family:'Gowun Dodum Head','Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em">
 <div class="site-drawer-header">
 <a href="/" class="site-brand"><span class="site-brand-mark" aria-hidden="true"><svg width="58" height="58" viewBox="0 0 100 100" style="display:block"><circle cx="50" cy="50" r="46.75" fill="#ffffff" stroke="#1D2B4F" stroke-width="6.5"/><path transform="translate(50 49) scale(1.06) translate(-46.25 -47.3)" d="M10.5 61 L16 58.6 Q18.5 57.6 21 58.8 L44 57.6 C46 52 49 40 53 30.5 L55 30 L56.4 31.3 L58.3 28.6 L59.8 30.5 L62 28.9 C63.5 33 64 38 64 42.5 C68 38 73 33.5 77.5 30.6 L78.6 33 L81 32.4 L80.6 35.6 C78 42 74 49 70.5 55 C75 56.5 78.5 58.5 82 60.6 C74 64.6 66 66.6 58 66.2 C52 65.8 47 63.2 43 62 L21 61.8 Q18 63 15.5 62 Z" fill="#1D2B4F" stroke="#1D2B4F" stroke-width="1" stroke-linejoin="round"/></svg></span><span class="site-brand-copy"><span>안도 기러기캠핑장</span><span>안도마을협동조합</span></span></a>
 <button type="button" class="site-menu-toggle" aria-label="메뉴 닫기" data-act="toggleMenu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
@@ -56,12 +56,26 @@ c:T2621,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: 
 </div>
 
 </x-if>
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le","$Lf",[]]}],["$L10","$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$8"}}]]
+<script>(function(){try{
+var h=JSON.parse(sessionStorage.getItem("ando-header")||"null");
+if(!h||typeof h.name!=="string"||typeof h.display!=="string")return;
+var admin=typeof h.adminHref==="string"&&h.adminHref.indexOf("/admin/")===0?h.adminHref:null;
+var root=document.querySelector(".site-root");if(!root)return;
+function el(t,a,x){var e=document.createElement(t);for(var k in a)e.setAttribute(k,a[k]);if(x)e.textContent=x;return e}
+function account(box){var a=el("a",{href:"/mypage/","class":"strong",title:h.name+"님","aria-label":h.name+"님, 마이페이지"},h.display);
+if(location.pathname.indexOf("/mypage/")===0)a.setAttribute("aria-current","page");
+box.appendChild(a);box.appendChild(el("button",{"class":"site-logout",type:"button"},"로그아웃"));return box}
+function sw(mobile){var a=el("a",{href:admin,"class":"site-switch-link"},"관리자 화면 ");if(mobile)a.setAttribute("data-act","closeMenu");
+a.appendChild(el("span",{"aria-hidden":"true"},"→"));return a}
+var u=root.querySelector('[data-slot="util"]');if(u)u.replaceChildren(account(el("div",{"class":"site-util"})));
+var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div",{"class":"site-mobile-top"}));if(admin)t.appendChild(sw(true));m.replaceChildren(t)}
+var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
+}catch(e){}})()</script>b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le","$Lf",[]]}],["$L10","$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$8"}}]]
 9:[["children",{"s":"geumodo","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
 1:[["children",{"s":"travel","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"금오도 둘러보기 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"안도로 오는 길에 지나는 금오도입니다. 비렁길 다섯 코스와 금오도의 특산물을 소개합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/travel/geumodo/"}],["$","meta","4",{"property":"og:title","content":"금오도 둘러보기 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"안도로 오는 길에 지나는 금오도입니다. 비렁길 다섯 코스와 금오도의 특산물을 소개합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/travel/geumodo/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"금오도 둘러보기 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"안도로 오는 길에 지나는 금오도입니다. 비렁길 다섯 코스와 금오도의 특산물을 소개합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L19","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$8"}},"a":"$@1b","u":"$@1c","b":"clV5xdmUzK1C6QPEItObv"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"금오도 둘러보기 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"안도로 오는 길에 지나는 금오도입니다. 비렁길 다섯 코스와 금오도의 특산물을 소개합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/travel/geumodo/"}],["$","meta","4",{"property":"og:title","content":"금오도 둘러보기 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"안도로 오는 길에 지나는 금오도입니다. 비렁길 다섯 코스와 금오도의 특산물을 소개합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/travel/geumodo/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"금오도 둘러보기 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"안도로 오는 길에 지나는 금오도입니다. 비렁길 다섯 코스와 금오도의 특산물을 소개합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L19","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$8"}},"a":"$@1b","u":"$@1c","b":"AReblEGEonDidLJffkzm0"}
 1f:"/_next/static/chunks/0-ws2jq9p91qz.js"
-20:"/_next/static/chunks/3s8wkc_x1ry1w.js"
+20:"/_next/static/chunks/191c9--h4y7gv.js"
 21:I[57585,["$3","$1f","$20"],"default"]
 22:I[97367,["$3"],"OutletBoundary"]
 1d:T1d065,<!-- 파일명: travel-geumodo.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
@@ -268,7 +282,7 @@ b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 </div>
 </div>
 d:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1d"}}]}]
-1e:T5479,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+1e:T54d5,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -279,9 +293,9 @@ d:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null
 <a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none">
 <svg width="54" height="54" viewBox="0 0 100 100" aria-hidden="true" style="display:block;flex:0 0 auto"><circle cx="50" cy="50" r="50" fill="#ffffff"/><path transform="translate(50 49) scale(1.06) translate(-46.25 -47.3)" d="M10.5 61 L16 58.6 Q18.5 57.6 21 58.8 L44 57.6 C46 52 49 40 53 30.5 L55 30 L56.4 31.3 L58.3 28.6 L59.8 30.5 L62 28.9 C63.5 33 64 38 64 42.5 C68 38 73 33.5 77.5 30.6 L78.6 33 L81 32.4 L80.6 35.6 C78 42 74 49 70.5 55 C75 56.5 78.5 58.5 82 60.6 C74 64.6 66 66.6 58 66.2 C52 65.8 47 63.2 43 62 L21 61.8 Q18 63 15.5 62 Z" fill="#1D2B4F" stroke="#1D2B4F" stroke-width="1" stroke-linejoin="round"/></svg>
 <span style="display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:24px;line-height:1.1;color:#ffffff">안도 기러기캠핑장</span><span style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:15px;line-height:1.1;color:#C9D6EE">안도마을협동조합</span></span>
-</a>
+</a><nav class="site-footer-nav site-footer-direct-nav" aria-label="사이트맵·약관"><ul class="site-footer-direct"><li><a href="/sitemap/">사이트맵</a></li><li><a href="/terms/">이용약관</a></li><li><a href="/privacy/" class="site-footer-privacy"><strong>개인정보처리방침</strong></a></li></ul></nav>
 </div>
-<nav class="site-footer-nav" aria-label="바로가기"><span class="site-footer-heading">바로가기</span><ul class="site-footer-groups"><li><strong>캠핑장 소개</strong><ul><li><a href="/#access">오시는 길</a></li><li><a href="/#coop">마을 조합</a></li><li><a href="/travel/ando/">주변 여행</a></li><li><a href="/character/">캐릭터 안내</a></li></ul></li><li><strong>이용 안내</strong><ul><li><a href="/info/">시설 안내</a></li><li><a href="/guide/">이용 안내</a></li><li><a href="/amenities/">주변 편의시설</a></li><li><a href="/faq/">자주 묻는 질문</a></li></ul></li><li><strong>예약 안내</strong><ul><li><a href="/price/">이용 요금</a></li><li><a href="/reserve/">예약 안내</a></li></ul></li></ul><ul class="site-footer-direct"><li><a href="/sitemap/">사이트맵</a></li><li><a href="/terms/">이용약관</a></li><li><a href="/privacy/" class="site-footer-privacy"><strong>개인정보처리방침</strong></a></li></ul></nav>
+<nav class="site-footer-nav" aria-label="바로가기"><span class="site-footer-heading">바로가기</span><ul class="site-footer-groups"><li><strong>캠핑장 소개</strong><ul><li><a href="/#access">오시는 길</a></li><li><a href="/#coop">마을 조합</a></li><li><a href="/travel/ando/">주변 여행</a></li><li><a href="/character/">캐릭터 안내</a></li></ul></li><li><strong>이용 안내</strong><ul><li><a href="/info/">시설 안내</a></li><li><a href="/guide/">이용 안내</a></li><li><a href="/amenities/">주변 편의시설</a></li><li><a href="/faq/">자주 묻는 질문</a></li></ul></li><li><strong>예약 안내</strong><ul><li><a href="/price/">이용 요금</a></li><li><a href="/reserve/">예약 안내</a></li></ul></li></ul></nav>
 <div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:2px">
 <span style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:19px;color:#FFD54F;margin-bottom:6px">문의 · 찾아오는 곳</span>
 <a href="tel:0616626664" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:26px;color:#ffffff;text-decoration:none;padding:8px 0">061-662-6664</a>
@@ -303,7 +317,7 @@ d:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null
 e:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1e"}}]
 f:["$","$18",null,{"children":["$","$L21",null,{"page":"geumodo"}]}]
 10:["$","script","script-0",{"src":"/_next/static/chunks/0-ws2jq9p91qz.js","async":true}]
-11:["$","script","script-1",{"src":"/_next/static/chunks/3s8wkc_x1ry1w.js","async":true}]
+11:["$","script","script-1",{"src":"/_next/static/chunks/191c9--h4y7gv.js","async":true}]
 12:["$","$L22",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
 1c:true
 8:300
