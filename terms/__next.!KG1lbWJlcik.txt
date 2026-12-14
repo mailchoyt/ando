@@ -59,11 +59,11 @@ var u=root.querySelector('[data-slot="util"]');if(u)u.replaceChildren(account(el
 var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div",{"class":"site-mobile-top"}));if(admin)t.appendChild(sw(true));m.replaceChildren(t)}
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
 }catch(e){}})()</script>8:X
-1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/24wwwmvp-vwfd.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/191c9--h4y7gv.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6",[]]}]]}],"p":"$@7","v":null,"s":"$8"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@9","u":"$@a","b":"AReblEGEonDidLJffkzm0"}
+1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/24wwwmvp-vwfd.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1qr4glwb-hy7s.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6",[]]}]]}],"p":"$@7","v":null,"s":"$8"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@9","u":"$@a","b":"k5jn1dGMVg7XoYB9Ph1vX"}
 b:"/_next/static/chunks/2dy8k08wzjv1q.js"
 c:"/_next/static/chunks/24wwwmvp-vwfd.js"
-d:"/_next/static/chunks/191c9--h4y7gv.js"
+d:"/_next/static/chunks/1qr4glwb-hy7s.js"
 e:I[37001,["$b","$c","$d"],"default"]
 f:I[39756,["$b"],"default"]
 10:I[37457,["$b"],"default"]
@@ -201,7 +201,7 @@ a:true
 14:["$","$16",null,{"children":["$","$L17",null,{"page":"notfound"}]}]
 1d:"/_next/static/chunks/2rv9nyky78kcu.js"
 1e:"/_next/static/chunks/1tng5pc8wgnek.js"
-1f:"/_next/static/chunks/0u_qkbwm18di9.js"
+1f:"/_next/static/chunks/0kafn6hi0umx4.js"
 20:I[22016,["$b","$1d","$1e","$1f"],""]
 8:300
 19:["$","$L20","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]
