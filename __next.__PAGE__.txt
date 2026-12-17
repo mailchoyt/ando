@@ -1,11 +1,11 @@
 2:"$Sreact.fragment"
-e:"/_next/static/chunks/2dy8k08wzjv1q.js"
-f:"ViewportBoundary"
-10:I[97367,["$e"],"$f"]
-11:"MetadataBoundary"
-12:I[97367,["$e"],"$11"]
-13:"$Sreact.suspense"
-14:I[27201,["$e"],"IconMark"]
+10:"/_next/static/chunks/1qyvhd5z8_33h.js"
+11:"ViewportBoundary"
+12:I[97367,["$10"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$10"],"$13"]
+15:"$Sreact.suspense"
+16:I[27201,["$10"],"IconMark"]
 3:T2b58,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
 <div style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
@@ -65,15 +65,17 @@ a.appendChild(el("span",{"aria-hidden":"true"},"→"));return a}
 var u=root.querySelector('[data-slot="util"]');if(u)u.replaceChildren(account(el("div",{"class":"site-util"})));
 var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div",{"class":"site-mobile-top"}));if(admin)t.appendChild(sw(true));m.replaceChildren(t)}
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
-}catch(e){}})()</script>d:X
-1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6",[]]}],"$L7","$L8"],["$L9","$La"],"$Lb"]}],"p":"$@c","v":null,"s":"$d"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","1",{"name":"description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/"}],["$","meta","4",{"property":"og:title","content":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","5",{"property":"og:description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L14","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$d"}},"a":"$@16","u":"$@17","b":"k5jn1dGMVg7XoYB9Ph1vX"}
-1a:"/_next/static/chunks/2t3gm5oo9je8u.js"
-1b:"/_next/static/chunks/1qr4glwb-hy7s.js"
-1c:I[57585,["$e","$1a","$1b"],"default"]
-1d:I[47820,["$e","$1a","$1b"],"default"]
-1e:I[97367,["$e"],"OutletBoundary"]
-18:T1868f,<!-- 파일명: main.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+}catch(e){}})()</script>f:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6",[]]}],"$L7","$L8","$L9","$La"],["$Lb","$Lc"],"$Ld"]}],"p":"$@e","v":null,"s":"$f"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","1",{"name":"description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/"}],["$","meta","4",{"property":"og:title","content":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","5",{"property":"og:description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"안도 기러기캠핑장 | 여수 안도 섬 캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다. 오시는 길과 시설, 요금, 예약 방법을 안내합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L16","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$f"}},"a":"$@18","u":"$@19","b":"Z1knsMP3BzftyGuH8qOtv"}
+1c:"/_next/static/chunks/0gyhkv24xg-mx.js"
+1d:"/_next/static/chunks/3dzjsdzlbs1lx.js"
+1e:I[57585,["$10","$1c","$1d"],"default"]
+1f:I[47820,["$10","$1c","$1d"],"default"]
+20:I[29442,["$10","$1c","$1d"],"default"]
+21:I[85807,["$10","$1c","$1d"],"default"]
+22:I[97367,["$10"],"OutletBoundary"]
+1a:T19af8,<!-- 파일명: main.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 1. 먼바다 (하늘 + 깊은 바다) -->
 <div id="top" style="background:#2E8FD0;position:relative;overflow:hidden">
 
@@ -105,7 +107,7 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <!-- 그림: 넓은 화면에서는 여수 + 섬, 좁은 화면에서는 섬만 -->
 <div style="position:relative;display:flex;justify-content:center;align-items:flex-end">
 <div style="flex:0 0 auto;overflow:hidden;width:clamp(0px, (100% - 899px) * 9999, 56.92%)">
-<svg viewBox="-180 0 740 490" role="img" aria-label="여수와 돌산 그림. 오동도 동백숲과 등대, KTX 열차, 여수항, 돌산대교와 해상케이블카, 돌산도의 향일암이 있고 신기항에서 배가 섬으로 떠난다" style="display:block;width:100%;height:auto">
+<svg data-motion="" viewBox="-180 0 740 490" role="img" aria-label="여수와 돌산 그림. 오동도 동백숲과 등대, KTX 열차, 여수항, 돌산대교와 해상케이블카, 돌산도의 향일암이 있고 신기항에서 배가 섬으로 떠난다" style="display:block;width:100%;height:auto">
 <path d="M-140 150 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
 <!-- 오동도: 동백숲과 등대, 방파제 길 -->
 <rect x="-122" y="398" width="40" height="8" rx="4" fill="#C9D6E2" stroke="#1D2B4F" stroke-width="2.5"/>
@@ -120,10 +122,17 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <!-- 엑스포: 빅오와 KTX -->
 <path d="M-92 470 L-90 349 Q-84 314 -40 308 Q6 304 30 349 L34 470 Z" fill="#8BD17C" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
 <path d="M-98 470 Q-90 392 -54 398 Q-14 388 26 398 L30 470 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
-<path d="M-42 349 H26" fill="none" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round"/>
+<!-- KTX: 오른쪽 여수 언덕 뒤에서 나와 왼쪽 산 터널로 들어가기를 되풀이한다. 터널(돌 테두리·어두운 굴)과 선로(터널 안까지 이어짐)는 모두 기차 뒤에 그리고, 터널 안쪽 왼편부터는 잘라 기차가 굴속으로 사라지게 한다 -->
+<path d="M-66 349 V335 Q-66 325 -54 325 Q-42 325 -42 335 V349 Z" fill="#2A3555"/>
+<path d="M-66 349 V335 Q-66 325 -54 325 Q-42 325 -42 335 V349" fill="none" stroke="#1D2B4F" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-66 349 V335 Q-66 325 -54 325 Q-42 325 -42 335 V349" fill="none" stroke="#C9D6E2" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-66 349 H26" fill="none" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round"/>
+<clipPath id="scene-ktx-line"><rect x="-62" y="316" width="122" height="34"/></clipPath>
+<g clip-path="url(#scene-ktx-line)"><g class="scene-ktx">
 <path d="M-34 347 Q-42 333 -24 329 H24 V347 Z" fill="#ffffff" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/>
 <path d="M-31 342 H24" fill="none" stroke="#2E6FD0" stroke-width="4" stroke-linecap="round"/>
 <path d="M-24 335 h5 M-12 335 h6 M0 335 h6 M12 335 h6" fill="none" stroke="#1D2B4F" stroke-width="3.5" stroke-linecap="round"/>
+</g></g>
 <rect x="-66" y="372" width="6" height="22" rx="2" fill="#B97A4A" stroke="#1D2B4F" stroke-width="2.5"/>
 <circle cx="-63" cy="364" r="14" fill="#5DBB63" stroke="#1D2B4F" stroke-width="3.5"/>
 <path d="M40 70 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
@@ -139,10 +148,12 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <path d="M64 470 Q62 393 76 391 H134 Q146 393 146 470 Z" fill="#2E8FD0" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/>
 <path d="M82 380 v-5 M104 380 v-5 M126 380 v-5" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round"/>
 <rect x="68" y="380" width="72" height="11" rx="5.5" fill="#C9D6E2" stroke="#1D2B4F" stroke-width="2.5"/>
-<rect x="84" y="390" width="9" height="7" rx="2.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/>
+<g class="scene-bob"><rect x="84" y="390" width="9" height="7" rx="2.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/>
 <path d="M76 396 h24 q-2 10 -12 10 q-10 0 -12 -10 z" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M119 398 v-9" fill="none" stroke="#1D2B4F" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g class="scene-bob"><path d="M119 398 v-9" fill="none" stroke="#1D2B4F" stroke-width="2.5" stroke-linecap="round"/>
 <path d="M108 398 h22 q-2 9 -11 9 q-9 0 -11 -9 z" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
 <path d="M151 398 Q152 386 155 378 h8 Q166 386 167 398 Z" fill="#E5484D" stroke="#1D2B4F" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M155 389 h8" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
 <rect x="154" y="369" width="10" height="9" rx="3" fill="#FFF3D6" stroke="#1D2B4F" stroke-width="2.5"/>
@@ -169,8 +180,9 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <path d="M356 470 Q354 399 368 397 H400 Q412 399 412 470 Z" fill="#2E8FD0" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/>
 <path d="M372 386 v-5 M396 386 v-5" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round"/>
 <rect x="360" y="386" width="48" height="11" rx="5.5" fill="#C9D6E2" stroke="#1D2B4F" stroke-width="2.5"/>
-<rect x="377" y="396" width="8" height="7" rx="2.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/>
+<g class="scene-bob"><rect x="377" y="396" width="8" height="7" rx="2.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/>
 <path d="M370 402 h22 q-2 9 -11 9 q-9 0 -11 -9 z" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
 <!-- 돌산대교 -->
 <rect x="179" y="270" width="7" height="172" rx="3.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.5"/>
 <rect x="227" y="270" width="7" height="172" rx="3.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.5"/>
@@ -179,19 +191,20 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <!-- 해상케이블카 -->
 <path d="M100 222 V238 M300 226 V260" fill="none" stroke="#1D2B4F" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M100 222 Q200 240 300 226" fill="none" stroke="#1D2B4F" stroke-width="2.5" stroke-linecap="round"/>
-<path d="M165 230 v7 M245 231 v7" fill="none" stroke="#1D2B4F" stroke-width="2.5" stroke-linecap="round"/>
-<rect x="156" y="237" width="18" height="15" rx="6.5" fill="#2E6FD0" stroke="#1D2B4F" stroke-width="2.5"/>
-<rect x="236" y="238" width="18" height="15" rx="6.5" fill="#E5484D" stroke="#1D2B4F" stroke-width="2.5"/>
-<path d="M160 243 h10 M240 244 h10" fill="none" stroke="#BFE6FF" stroke-width="3" stroke-linecap="round"/>
+<!-- 케이블카 두 대가 줄을 따라 여수와 돌산 사이를 엇갈려 오간다(처음 그림 자리에서 출발) -->
+<g><animateMotion dur="24.2s" repeatCount="indefinite" calcMode="linear" keyPoints="0.326;0.9;0.9;0.1;0.1;0.326" keyTimes="0.0;0.2845;0.3878;0.7845;0.8878;1" path="M100 222 Q200 240 300 226"/><g transform="translate(-165 -230)"><path d="M165 230 v7" fill="none" stroke="#1D2B4F" stroke-width="2.5" stroke-linecap="round"/><rect x="156" y="237" width="18" height="15" rx="6.5" fill="#2E6FD0" stroke="#1D2B4F" stroke-width="2.5"/><path d="M160 243 h10" fill="none" stroke="#BFE6FF" stroke-width="3" stroke-linecap="round"/></g></g>
+<g><animateMotion dur="24.2s" repeatCount="indefinite" calcMode="linear" keyPoints="0.725;0.1;0.1;0.9;0.9;0.725" keyTimes="0.0;0.3099;0.4132;0.8099;0.9132;1" path="M100 222 Q200 240 300 226"/><g transform="translate(-245 -231)"><path d="M245 231 v7" fill="none" stroke="#1D2B4F" stroke-width="2.5" stroke-linecap="round"/><rect x="236" y="238" width="18" height="15" rx="6.5" fill="#E5484D" stroke="#1D2B4F" stroke-width="2.5"/><path d="M240 244 h10" fill="none" stroke="#BFE6FF" stroke-width="3" stroke-linecap="round"/></g></g>
 <path d="M200 412 q8 -6 16 0 M446 412 q5 -6 10 0" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
-<!-- 떠나는 배 -->
-<circle cx="485" cy="367" r="4.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.5"/>
-<circle cx="477" cy="357" r="5.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.5"/>
+<!-- 떠나는 배: 앞뒤로 오가며 물결에 흔들리고 굴뚝 연기가 차례로 피어오른다 -->
+<g class="scene-sail"><g class="scene-bob">
+<circle class="scene-puff" cx="485" cy="367" r="4.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.5"/>
+<circle class="scene-puff" style="animation-delay:-0.9s" cx="477" cy="357" r="5.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.5"/>
 <rect x="488" y="375" width="9" height="20" rx="4.5" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="2.5"/>
 <rect x="478" y="384" width="52" height="26" rx="12" fill="#FFD54F" stroke="#1D2B4F" stroke-width="3.5"/>
 <circle cx="497" cy="396" r="4.4" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="2.2"/><circle cx="514" cy="396" r="4.4" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="2.2"/>
 <path d="M468 404 H546 Q560 404 556 414 Q548 440 530 446 H486 Q464 446 462 410 Q462 404 468 404 Z" fill="#ffffff" stroke="#1D2B4F" stroke-width="3.5" stroke-linejoin="round"/>
 <path d="M471 418 H548" fill="none" stroke="#FF8A7A" stroke-width="4.5" stroke-linecap="round"/>
+</g></g>
 <!-- 이름표 -->
 <rect x="40" y="172" width="76" height="40" rx="20" fill="#ffffff" stroke="#1D2B4F" stroke-width="3"/>
 <text x="78" y="201" text-anchor="middle" font-family="Gowun Dodum, sans-serif" font-weight="700" font-size="24" fill="#1D2B4F" stroke="#1D2B4F" stroke-width="0.58" stroke-linejoin="round">여수</text>
@@ -212,17 +225,19 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 </svg>
 </div>
 <div style="flex:0 0 auto;width:clamp(43.08%, (900px - 100%) * 9999, 100%);max-width:560px">
-<svg viewBox="0 150 560 490" role="img" aria-label="큰 섬 금오도와 작은 섬 안도가 안도대교로 이어진 만화 그림. 금오도에는 벼랑길인 비렁길과 동백나무가, 안도에는 기러기캠핑장 텐트와 몽돌이 있고, 바다에는 배와 물고기, 하늘에는 기러기가 있다" style="position:relative;width:100%;height:auto;display:block">
+<svg data-motion="" viewBox="0 150 560 490" role="img" aria-label="큰 섬 금오도와 작은 섬 안도가 안도대교로 이어진 만화 그림. 금오도에는 벼랑길인 비렁길과 동백나무가, 안도에는 기러기캠핑장 텐트와 몽돌이 있고, 바다에는 배와 물고기, 하늘에는 기러기가 있다" style="position:relative;width:100%;height:auto;display:block">
+<g data-hero-sun="">
 <circle cx="452" cy="212" r="40" fill="#FFD54F" stroke="#1D2B4F" stroke-width="4"/>
 <path d="M438 210 q4 5 8 0 M458 210 q4 5 8 0" fill="none" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round"/>
 <path d="M443 224 q9 8 18 0" fill="none" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round"/>
 <circle cx="432" cy="223" r="4.5" fill="#FF8A7A" opacity="0.7"/><circle cx="472" cy="223" r="4.5" fill="#FF8A7A" opacity="0.7"/>
+</g>
 <path d="M60 204 a22 22 0 0 1 40 -14 a26 26 0 0 1 48 8 a18 18 0 0 1 4 34 h-88 a16 16 0 0 1 -4 -28 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
 <path d="M306 180 a16 16 0 0 1 30 -8 a18 18 0 0 1 32 10 a12 12 0 0 1 0 24 h-60 a12 12 0 0 1 -2 -26 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
-<!-- 기러기: 안도 쪽으로 날아감 -->
-<path d="M306 262 q12 -12 24 0 q12 -12 24 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round"/>
-<path d="M366 232 q9 -9 18 0 q9 -9 18 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round"/>
-<path d="M276 226 q8 -8 16 0 q8 -8 16 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round"/>
+<!-- 기러기: 안도 쪽으로 날아감(날갯짓하며 오르내린다) -->
+<g class="scene-drift" style="animation-delay:-0.0s"><path class="scene-flap" style="animation-delay:-0.00s" d="M306 262 q12 -12 24 0 q12 -12 24 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round"/></g>
+<g class="scene-drift" style="animation-delay:-1.7s"><path class="scene-flap" style="animation-delay:-0.25s" d="M366 232 q9 -9 18 0 q9 -9 18 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round"/></g>
+<g class="scene-drift" style="animation-delay:-3.4s"><path class="scene-flap" style="animation-delay:-0.50s" d="M276 226 q8 -8 16 0 q8 -8 16 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round"/></g>
 <!-- 금오도 (큰 섬) -->
 <path d="M28 620 L28 430 Q34 380 90 350 Q140 326 188 356 Q226 380 262 376 Q312 372 338 500 L346 620 Z" fill="#8BD17C" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
 <path d="M70 620 Q80 552 130 556 Q210 538 290 552 Q336 548 352 620 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
@@ -243,14 +258,17 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <circle cx="96" cy="446" r="4.6" fill="#FF9EC4" stroke="#1D2B4F" stroke-width="1.6"/><circle cx="96" cy="446" r="1.6" fill="#FFD54F"/>
 <circle cx="140" cy="430" r="4.6" fill="#ffffff" stroke="#1D2B4F" stroke-width="1.6"/><circle cx="140" cy="430" r="1.6" fill="#FFD54F"/>
 <!-- 반짝임 -->
-<path d="M160 286 q2 8 10 10 q-8 2 -10 10 q-2 -8 -10 -10 q8 -2 10 -10 z" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2" stroke-linejoin="round"/>
-<path d="M176 312 q1.2 5 6 6 q-4.8 1 -6 6 q-1.2 -5 -6 -6 q4.8 -1 6 -6 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="1.8" stroke-linejoin="round"/>
+<path class="scene-twinkle" d="M160 286 q2 8 10 10 q-8 2 -10 10 q-2 -8 -10 -10 q8 -2 10 -10 z" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2" stroke-linejoin="round"/>
+<path class="scene-twinkle" style="animation-delay:-0.8s" d="M176 312 q1.2 5 6 6 q-4.8 1 -6 6 q-1.2 -5 -6 -6 q4.8 -1 6 -6 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="1.8" stroke-linejoin="round"/>
+<!-- 비렁길 나그네: 길을 따라 걸어갔다가(금오도 이름표 앞에서) 돌아선다(발끝이 길 위, 걸음마다 통통). 처음 그림 자리에서 출발 -->
+<g><animateMotion dur="36.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0.097;0.86;0.86;0;0;0.097" keyTimes="0.0;0.4013;0.4569;0.9013;0.9569;1" path="M92 371 Q104 364 116 372 Q150 388 170 368 Q186 352 208 380"/><g><animateTransform attributeName="transform" type="scale" calcMode="discrete" values="1 1;-1 1;1 1" keyTimes="0;0.4569;0.9569" dur="36.0s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.8;0 0" dur="0.55s" repeatCount="indefinite"/><g transform="translate(-104 -368)">
 <path d="M101 358 L99 368 M107 358 L109 368 M98 347 l-6 5 M110 347 l7 -5" fill="none" stroke="#1D2B4F" stroke-width="2.5" stroke-linecap="round"/>
 <rect x="98" y="342" width="12" height="17" rx="5" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="2.5"/>
 <circle cx="104" cy="335" r="6.5" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="2.5"/>
 <!-- 나들이 모자 -->
 <path d="M97.5 331 q6.5 -12 13 0 z" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2.5" stroke-linejoin="round"/>
 <ellipse cx="104" cy="331" rx="12" ry="3.2" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2.5"/>
+</g></g></g></g>
 <!-- 동백나무 -->
 <rect x="221" y="440" width="8" height="30" rx="3" fill="#B97A4A" stroke="#1D2B4F" stroke-width="3"/>
 <circle cx="225" cy="428" r="22" fill="#5DBB63" stroke="#1D2B4F" stroke-width="4"/>
@@ -285,17 +303,19 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <path d="M352 531 V590 M384 531 V590" fill="none" stroke="#1D2B4F" stroke-width="8.5" stroke-linecap="round"/>
 <path d="M352 531 V590 M384 531 V590" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
 <!-- 물고기: 풍부한 어장 -->
-<g transform="translate(368 548) rotate(-25)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3"/><circle cx="-8" cy="-2" r="1.8" fill="#1D2B4F"/></g>
-<g transform="translate(366 574) rotate(155) scale(0.7)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3"/><circle cx="-8" cy="2" r="1.8" fill="#1D2B4F"/></g>
+<g class="scene-jump"><g transform="translate(368 548) rotate(-25)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3"/><circle cx="-8" cy="-2" r="1.8" fill="#1D2B4F"/></g></g>
+<g class="scene-jump" style="animation-delay:-1.1s"><g transform="translate(366 574) rotate(155) scale(0.7)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3"/><circle cx="-8" cy="2" r="1.8" fill="#1D2B4F"/></g></g>
 <path d="M340 556 q5 -7 10 0 M384 550 q5 -7 10 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
-<!-- 금오도 왼쪽의 작은 배 -->
-<circle cx="13" cy="536" r="3.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/>
-<circle cx="8" cy="527" r="4.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/>
+<!-- 금오도 왼쪽의 작은 배: 흔들리고 연기가 피어오른다 -->
+<g class="scene-bob" style="animation-delay:-0.7s">
+<circle class="scene-puff" cx="13" cy="536" r="3.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/>
+<circle class="scene-puff" style="animation-delay:-0.9s" cx="8" cy="527" r="4.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/>
 <rect x="14" y="540" width="6" height="13" rx="3" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2.2"/>
 <rect x="12" y="546" width="23" height="15" rx="7" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.8"/>
 <circle cx="26" cy="553" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/>
 <path d="M7 558 H40 Q48 558 46 566 L41 606 H13 L4 563 Q4 558 7 558 Z" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/>
 <path d="M10 567 H43" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+</g>
 <!-- 이름표 -->
 <rect x="196" y="318" width="104" height="40" rx="20" fill="#ffffff" stroke="#1D2B4F" stroke-width="3"/>
 <text x="248" y="347" text-anchor="middle" font-family="Gowun Dodum, sans-serif" font-weight="700" font-size="24" fill="#1D2B4F" stroke="#1D2B4F" stroke-width="0.58" stroke-linejoin="round">금오도</text>
@@ -397,7 +417,7 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <!-- 약도 -->
 <div style="flex:1 1 400px;min-width:0;max-width:600px;margin:0 auto;display:flex;flex-direction:column;gap:22px">
 <div style="border:3px solid #1D2B4F;box-shadow:8px 8px 0 #1D2B4F;border-radius:28px;overflow:hidden;background:#2E8FD0">
-<svg viewBox="0 0 560 560" role="img" aria-label="약도. 여수항과 돌산 신기항에서 배를 타고 금오도 여천항으로 들어온 뒤, 차로 안도대교를 건너 안도 기러기캠핑장까지 가는 길" style="display:block;width:100%;height:auto">
+<svg data-motion="" viewBox="0 0 560 560" role="img" aria-label="약도. 여수항과 돌산 신기항에서 배를 타고 금오도 여천항으로 들어온 뒤, 차로 안도대교를 건너 안도 기러기캠핑장까지 가는 길" style="display:block;width:100%;height:auto">
 <rect width="560" height="560" fill="#2E8FD0"/>
 <path d="M40 232 q8 -7 16 0 q8 -7 16 0 M452 382 q8 -7 16 0 q8 -7 16 0 M52 304 q7 -6 14 0 M470 60 q8 -7 16 0 q8 -7 16 0 M236 196 q7 -6 14 0 M40 524 q8 -7 16 0 q8 -7 16 0 M250 250 q7 -6 14 0" fill="none" stroke="#8FD0F2" stroke-width="3.5" stroke-linecap="round"/>
 <!-- 여수, 돌산, 금오도, 안도 -->
@@ -417,12 +437,12 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <!-- 캠핑장 텐트 -->
 <path d="M420 496 Q420 468 435 468 Q450 468 450 496 Z" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/>
 <path d="M430 496 Q430 482 435 482 Q440 482 440 496 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="2.2" stroke-linejoin="round"/>
-<!-- 자동차 -->
-<g transform="translate(304 420)"><path d="M5 4 Q7 -4 12 -4 Q17 -4 18 4 Z" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="2" stroke-linejoin="round"/><rect x="0" y="3" width="23" height="11" rx="5.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.2"/><circle cx="6" cy="15" r="2.8" fill="#1D2B4F"/><circle cx="17" cy="15" r="2.8" fill="#1D2B4F"/></g>
-<!-- 배 1: 신기항 출발 -->
-<g transform="translate(286 298)"><circle cx="-10" cy="-33" r="3.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/><circle cx="-17" cy="-41" r="4.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/><rect x="-13" y="-27" width="7" height="14" rx="3.5" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="2.2"/><rect x="-19" y="-17" width="32" height="18" rx="8.5" fill="#FFD54F" stroke="#1D2B4F" stroke-width="3"/><circle cx="-8" cy="-8" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/><circle cx="4" cy="-8" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/><path d="M-28 0 H22 Q32 0 29 7 Q24 20 12 20 H-16 Q-28 20 -30 4 Q-30 0 -28 0 Z" fill="#ffffff" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/><path d="M-24 8 H25" fill="none" stroke="#FF8A7A" stroke-width="4" stroke-linecap="round"/></g>
-<!-- 배 2: 여수항 출발 -->
-<g transform="translate(144 254)"><circle cx="-10" cy="-33" r="3.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/><circle cx="-17" cy="-41" r="4.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/><rect x="-13" y="-27" width="7" height="14" rx="3.5" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2.2"/><rect x="-19" y="-17" width="32" height="18" rx="8.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="3"/><circle cx="-8" cy="-8" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/><circle cx="4" cy="-8" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/><path d="M-28 0 H22 Q32 0 29 7 Q24 20 12 20 H-16 Q-28 20 -30 4 Q-30 0 -28 0 Z" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/><path d="M-24 8 H25" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></g>
+<!-- 자동차: 찻길을 따라 여천항과 캠핑장 사이를 오간다(항구·캠핑장에서 잠시 멈춤, 처음 그림 자리에서 출발) -->
+<g><animateMotion dur="24.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0.242;1;1;0;0;0.242" keyTimes="0.0;0.2841;0.4091;0.7841;0.9091;1" path="M300 392 Q322 428 336 460 L396 474 Q410 478 420 484"/><g transform="translate(-11.5 -9)"><path d="M5 4 Q7 -4 12 -4 Q17 -4 18 4 Z" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="2" stroke-linejoin="round"/><rect x="0" y="3" width="23" height="11" rx="5.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.2"/><circle cx="6" cy="15" r="2.8" fill="#1D2B4F"/><circle cx="17" cy="15" r="2.8" fill="#1D2B4F"/></g></g>
+<!-- 배 1: 신기항 출발 — 뱃길을 따라 신기항과 여천항을 오가고(항구에서 잠시 멈춤) 물결에 살짝 흔들린다. 처음 그림 자리에서 출발 -->
+<g><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0.462;1;1;0;0;0.462" keyTimes="0.0;0.1956;0.332;0.6956;0.832;1" path="M314 240 Q276 300 294 372"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="2.2s" repeatCount="indefinite"/><circle class="scene-puff" cx="-10" cy="-33" r="3.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/><circle class="scene-puff" style="animation-delay:-0.9s" cx="-17" cy="-41" r="4.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/><rect x="-13" y="-27" width="7" height="14" rx="3.5" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="2.2"/><rect x="-19" y="-17" width="32" height="18" rx="8.5" fill="#FFD54F" stroke="#1D2B4F" stroke-width="3"/><circle cx="-8" cy="-8" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/><circle cx="4" cy="-8" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/><path d="M-28 0 H22 Q32 0 29 7 Q24 20 12 20 H-16 Q-28 20 -30 4 Q-30 0 -28 0 Z" fill="#ffffff" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/><path d="M-24 8 H25" fill="none" stroke="#FF8A7A" stroke-width="4" stroke-linecap="round"/></g></g>
+<!-- 배 2: 여수항 출발 — 여수항과 여천항을 오간다 -->
+<g><animateMotion dur="34.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0.325;1;1;0;0;0.325" keyTimes="0.0;0.2779;0.3662;0.7779;0.8662;1" path="M150 162 Q120 260 190 300 Q250 330 290 376"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="2.6s" repeatCount="indefinite"/><circle class="scene-puff" cx="-10" cy="-33" r="3.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/><circle class="scene-puff" style="animation-delay:-0.9s" cx="-17" cy="-41" r="4.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="2"/><rect x="-13" y="-27" width="7" height="14" rx="3.5" fill="#FFD54F" stroke="#1D2B4F" stroke-width="2.2"/><rect x="-19" y="-17" width="32" height="18" rx="8.5" fill="#ffffff" stroke="#1D2B4F" stroke-width="3"/><circle cx="-8" cy="-8" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/><circle cx="4" cy="-8" r="3.2" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="1.8"/><path d="M-28 0 H22 Q32 0 29 7 Q24 20 12 20 H-16 Q-28 20 -30 4 Q-30 0 -28 0 Z" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="3" stroke-linejoin="round"/><path d="M-24 8 H25" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></g></g>
 <!-- 번호 -->
 <circle cx="289" cy="345" r="16" fill="#FFD54F" stroke="#1D2B4F" stroke-width="3"/><text x="289" y="352.5" text-anchor="middle" font-family="Gowun Dodum, sans-serif" font-weight="700" font-size="21" fill="#1D2B4F" stroke="#1D2B4F" stroke-width="0.50" stroke-linejoin="round">1</text>
 <circle cx="222" cy="318" r="16" fill="#FFD54F" stroke="#1D2B4F" stroke-width="3"/><text x="222" y="325.5" text-anchor="middle" font-family="Gowun Dodum, sans-serif" font-weight="700" font-size="21" fill="#1D2B4F" stroke="#1D2B4F" stroke-width="0.50" stroke-linejoin="round">2</text>
@@ -509,14 +529,15 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 </div>
 </div>
 </div>
-<!-- 배 시간 안내 -->
-<div style="display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between">
+<!-- 배 시간 안내: [배 시간표]를 누르면 오늘·내일 배편을 바로 조회해 아래 칸에 보여 준다(site-interactions.js ferryShow). 채팅의 "배 시간표" 링크는 /#ferry 로 와서 칸을 연다 -->
+<div id="ferry" style="display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;scroll-margin-top:110px">
 <p style="flex:1 1 360px;min-width:0;margin:0;font-size:17px;line-height:1.7">배 시간은 계절과 날씨에 따라 달라집니다. 승선권과 차량 선적의 예매 가능 여부는 항로와 날짜에 따라 달라집니다. 출발 전에 선사에 확인해 주세요.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px">
-<a href="http://company.haewoon.co.kr/CompanySite/View.aspx?CompanyID=9214&amp;MenuCode=53" target="_blank" rel="noopener noreferrer" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:19px;color:#1D2B4F;background:#FFD54F;border:3px solid #1D2B4F;box-shadow:5px 5px 0 #1D2B4F;text-decoration:none;padding:12px 24px;border-radius:999px">한림해운 배 시간표</a>
+<button type="button" data-act="ferryShow" aria-expanded="false" aria-controls="ferry-board-main" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:19px;color:#1D2B4F;background:#FFD54F;border:3px solid #1D2B4F;box-shadow:5px 5px 0 #1D2B4F;text-decoration:none;padding:12px 24px;border-radius:999px;cursor:pointer">배 시간표</button>
 <a href="tel:0616668092" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:19px;color:#1D2B4F;background:#ffffff;border:3px solid #1D2B4F;box-shadow:5px 5px 0 #1D2B4F;text-decoration:none;padding:12px 24px;border-radius:999px">한림해운 061-666-8092</a>
 </div>
 </div>
+<div id="ferry-board-main" class="site-ferry-board" data-ferry-board hidden aria-live="polite"></div>
 </div>
 </div>
 
@@ -538,7 +559,7 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:28px 40px;align-items:center">
 <div style="flex:1 1 360px;min-width:0;max-width:540px;margin:0 auto">
-<svg viewBox="0 0 520 320" role="img" aria-label="등대가 선 방파제와 고깃배가 떠 있는 안도 포구 마을에서, 미역을 말리는 선창 위에 주민 세 사람이 손을 잡고 웃고 있는 그림" style="display:block;width:100%;height:auto">
+<svg data-motion="" viewBox="0 0 520 320" role="img" aria-label="등대가 선 방파제와 고깃배가 떠 있는 안도 포구 마을에서, 미역을 말리는 선창 위에 주민 세 사람이 손을 잡고 웃고 있는 그림" style="display:block;width:100%;height:auto">
 <path d="M306 60 q10 -10 20 0 q10 -10 20 0 M372 96 q8 -8 16 0 q8 -8 16 0 M214 44 q7 -7 14 0 q7 -7 14 0" fill="none" stroke="#1D2B4F" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M20 250 Q34 104 150 96 Q262 92 300 250 Z" fill="#8BD17C" stroke="#1D2B4F" stroke-width="4" stroke-linejoin="round"/>
 <rect x="52" y="180" width="52" height="40" rx="5" fill="#ffffff" stroke="#1D2B4F" stroke-width="3.5"/><path d="M44 184 Q48 160 78 158 Q108 160 112 184 Z" fill="#2E6FD0" stroke="#1D2B4F" stroke-width="3.5" stroke-linejoin="round"/><rect x="59" y="191" width="11" height="11" rx="2.5" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="2.2"/><rect x="82" y="196" width="13" height="24" rx="3" fill="#FFD0C8" stroke="#1D2B4F" stroke-width="2.5"/>
@@ -574,9 +595,10 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <path d="M303 272 q6 -12 14 0 M317 272 q6 -10 12 0" fill="#ffffff" stroke="#1D2B4F" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M302 284 h26" fill="none" stroke="#1D2B4F" stroke-width="2.5" stroke-linecap="round"/>
 <circle cx="284" cy="298" r="8" fill="#FFD54F" stroke="#1D2B4F" stroke-width="3"/><circle cx="330" cy="300" r="7" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="3"/>
-<path d="M202 242 C190 234 190 222 196 221 Q200 220 202 225 Q204 220 208 221 C214 222 214 234 202 242 Z" fill="#E8503F" stroke="#1D2B4F" stroke-width="2.5" stroke-linejoin="round"/>
+<g class="scene-beat"><path d="M202 242 C190 234 190 222 196 221 Q200 220 202 225 Q204 220 208 221 C214 222 214 234 202 242 Z" fill="#E8503F" stroke="#1D2B4F" stroke-width="2.5" stroke-linejoin="round"/></g>
 <path d="M139 280 l-12 -12 M265 280 l12 -12 M163 282 q14 9 28 0 M213 282 q14 9 28 0" fill="none" stroke="#1D2B4F" stroke-width="3.5" stroke-linecap="round"/>
-<rect x="139" y="270" width="24" height="32" rx="10" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="3"/><circle cx="151" cy="258" r="12" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="3"/><path d="M146 260 q5 5 10 0" fill="none" stroke="#1D2B4F" stroke-width="2.2" stroke-linecap="round"/><circle cx="147" cy="255" r="1.4" fill="#1D2B4F"/><circle cx="155" cy="255" r="1.4" fill="#1D2B4F"/><rect x="190" y="270" width="24" height="32" rx="10" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="3"/><circle cx="202" cy="258" r="12" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="3"/><path d="M197 260 q5 5 10 0" fill="none" stroke="#1D2B4F" stroke-width="2.2" stroke-linecap="round"/><circle cx="198" cy="255" r="1.4" fill="#1D2B4F"/><circle cx="206" cy="255" r="1.4" fill="#1D2B4F"/><rect x="241" y="270" width="24" height="32" rx="10" fill="#FFD54F" stroke="#1D2B4F" stroke-width="3"/><circle cx="253" cy="258" r="12" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="3"/><path d="M248 260 q5 5 10 0" fill="none" stroke="#1D2B4F" stroke-width="2.2" stroke-linecap="round"/><circle cx="249" cy="255" r="1.4" fill="#1D2B4F"/><circle cx="257" cy="255" r="1.4" fill="#1D2B4F"/>
+<!-- 주민 세 사람: 차례로 통통 뛴다(맞잡은 팔은 몸 뒤라 떨어져 보이지 않는다) -->
+<g class="scene-hop" style="animation-delay:0.00s"><rect x="139" y="270" width="24" height="32" rx="10" fill="#FF8A7A" stroke="#1D2B4F" stroke-width="3"/><circle cx="151" cy="258" r="12" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="3"/><path d="M146 260 q5 5 10 0" fill="none" stroke="#1D2B4F" stroke-width="2.2" stroke-linecap="round"/><circle cx="147" cy="255" r="1.4" fill="#1D2B4F"/><circle cx="155" cy="255" r="1.4" fill="#1D2B4F"/></g><g class="scene-hop" style="animation-delay:0.18s"><rect x="190" y="270" width="24" height="32" rx="10" fill="#BFE6FF" stroke="#1D2B4F" stroke-width="3"/><circle cx="202" cy="258" r="12" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="3"/><path d="M197 260 q5 5 10 0" fill="none" stroke="#1D2B4F" stroke-width="2.2" stroke-linecap="round"/><circle cx="198" cy="255" r="1.4" fill="#1D2B4F"/><circle cx="206" cy="255" r="1.4" fill="#1D2B4F"/></g><g class="scene-hop" style="animation-delay:0.36s"><rect x="241" y="270" width="24" height="32" rx="10" fill="#FFD54F" stroke="#1D2B4F" stroke-width="3"/><circle cx="253" cy="258" r="12" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="3"/><path d="M248 260 q5 5 10 0" fill="none" stroke="#1D2B4F" stroke-width="2.2" stroke-linecap="round"/><circle cx="249" cy="255" r="1.4" fill="#1D2B4F"/><circle cx="257" cy="255" r="1.4" fill="#1D2B4F"/></g>
 </svg>
 </div>
 <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:14px">
@@ -701,8 +723,8 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 </div>
 </div>
 </div>
-4:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$18"}}]}]
-19:T54d5,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+4:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1a"}}]}]
+1b:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -728,23 +750,53 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 </div>
 </footer>
 
+<!-- 문의 채팅(안도리): 오른쪽 아래 단추를 누르면 채팅창이 열린다. 동작은 lib/site-interactions.js, AI 답변은 서버(/api/v1/public/ai/chat) -->
+<template id="tpl-me"><div style="align-self:flex-end;max-width:85%;background:#FFD54F;border:2px solid #1D2B4F;border-radius:16px 16px 4px 16px;padding:8px 12px;font-size:15px;line-height:1.55"><span data-f="text" style="white-space:pre-wrap;word-break:break-word"></span></div></template>
+<template id="tpl-bot"><div style="align-self:flex-start;max-width:90%;background:#E8F6FF;border:2px solid #1D2B4F;border-radius:16px 16px 16px 4px;padding:8px 12px;font-size:15px;line-height:1.55"><span data-f="text" style="white-space:pre-wrap;word-break:break-word"></span><a data-f="link" href="" style="display:block;margin-top:6px;color:#1D2B4F;font-weight:700"></a></div></template>
+<x-if data-if="chatOpen" hidden>
+<section role="dialog" aria-label="안도리 문의 채팅" class="site-chat-panel">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;background:#FFD54F;border-bottom:3px solid #1D2B4F;padding:10px 14px">
+<span style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:18px;color:#1D2B4F">안도리에게 물어보세요</span>
+<button type="button" data-act="closeChat" aria-label="채팅 닫기" style="border:0;background:transparent;color:#1D2B4F;font-size:26px;line-height:1;cursor:pointer;padding:2px 6px">&times;</button>
+</div>
+<div id="chat-box" aria-live="polite" style="flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:12px;background:#ffffff">
+<div style="align-self:flex-start;max-width:90%;background:#E8F6FF;border:2px solid #1D2B4F;border-radius:16px 16px 16px 4px;padding:8px 12px;font-size:15px;line-height:1.55">안녕하세요, 안도리예요! 캠핑장에 대해 궁금한 걸 물어봐 주세요.</div>
+<div style="display:flex;flex-wrap:wrap;gap:6px">
+<button type="button" data-act="chatAsk" data-q="배 시간이 어떻게 돼요?" style="border:2px solid #1D2B4F;background:#ffffff;border-radius:999px;padding:5px 11px;font-size:14px;color:#1D2B4F;cursor:pointer">배 시간</button>
+<button type="button" data-act="chatAsk" data-q="이용 요금이 얼마예요?" style="border:2px solid #1D2B4F;background:#ffffff;border-radius:999px;padding:5px 11px;font-size:14px;color:#1D2B4F;cursor:pointer">이용 요금</button>
+<button type="button" data-act="chatAsk" data-q="입실 퇴실 시간이 궁금해요" style="border:2px solid #1D2B4F;background:#ffffff;border-radius:999px;padding:5px 11px;font-size:14px;color:#1D2B4F;cursor:pointer">입퇴실 시간</button>
+<button type="button" data-act="chatAsk" data-q="환불 규정이 어떻게 돼요?" style="border:2px solid #1D2B4F;background:#ffffff;border-radius:999px;padding:5px 11px;font-size:14px;color:#1D2B4F;cursor:pointer">환불 규정</button>
+</div>
+</div>
+<p style="margin:0;padding:6px 12px;border-top:1px solid #D5DDEB;background:#F6F9FD;font-size:12px;line-height:1.45;color:#4A5878">안도리는 AI이므로 실수할 수 있습니다. (개인정보는 적지 마세요.)</p>
+<div style="display:flex;gap:8px;padding:10px 12px;border-top:3px solid #1D2B4F;background:#ffffff">
+<input id="chat-input" type="text" maxlength="500" autocomplete="off" placeholder="궁금한 걸 적어 주세요" aria-label="질문 입력" style="flex:1 1 auto;min-width:0;box-sizing:border-box;border:2px solid #1D2B4F;border-radius:12px;padding:9px 12px;font-size:16px">
+<button type="button" data-act="chatSend" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;flex:0 0 auto;border:2px solid #1D2B4F;border-radius:12px;background:#1D2B4F;color:#ffffff;padding:0 16px;font-size:16px;cursor:pointer">보내기</button>
+</div>
+</section>
+</x-if>
+<x-if data-if="chatClosed" hidden><div aria-hidden="true" style="position:fixed;right:96px;bottom:40px;z-index:60;font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:15px;color:#1D2B4F;background:#ffffff;border:3px solid #1D2B4F;border-radius:14px;box-shadow:3px 3px 0 #1D2B4F;padding:6px 12px;white-space:nowrap;pointer-events:none">궁금한 게 있나요?</div></x-if>
+<x-if data-if="chatAvail" hidden><div role="button" tabindex="0" data-act="toggleChat" aria-label="안도리에게 문의하기" style="position:fixed;right:22px;bottom:22px;z-index:60;width:66px;height:66px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#BFE6FF;box-shadow:4px 4px 0 #1D2B4F;overflow:hidden;cursor:pointer"><img src="/assets/img/andori-face.png" alt="" width="60" height="60" style="display:block;width:100%;height:100%;object-fit:cover"></div></x-if>
+
 <!-- 위로 가기 단추: 한 화면쯤 아래부터만 자리가 생겨서, 맨 위에서는 안 보이고 내려가면 오른쪽 아래에 붙음 -->
 <div style="position:absolute;left:0;right:0;top:min(calc(100vh + 200px), calc(100% - 90px));bottom:0;z-index:20;pointer-events:none;display:flex;flex-direction:column;justify-content:flex-end">
 <div style="position:sticky;bottom:0;height:0">
-<a href="#top" aria-label="맨 위로 가기" style="pointer-events:auto;position:absolute;right:25px;bottom:25px;width:54px;height:54px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#FFD54F;box-shadow:4px 4px 0 #1D2B4F;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+<a href="#top" aria-label="맨 위로 가기" style="pointer-events:auto;position:absolute;right:28px;bottom:104px;width:54px;height:54px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#FFD54F;box-shadow:4px 4px 0 #1D2B4F;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 </div>
 </div>
-5:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$19"}}]
-6:["$","$13",null,{"children":["$","$L1c",null,{"page":"main"}]}]
-7:["$","$L1d",null,{}]
-8:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Campground\",\"@id\":\"https://andocamping.nammyeon.kr/#campground\",\"name\":\"안도 기러기캠핑장\",\"url\":\"https://andocamping.nammyeon.kr/\",\"image\":\"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg\",\"description\":\"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다.\",\"telephone\":\"061-662-6664\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"KR\",\"addressRegion\":\"전라남도\",\"addressLocality\":\"여수시\",\"streetAddress\":\"남면 안도해변길 65\"},\"checkinTime\":\"14:00\",\"checkoutTime\":\"11:00\",\"priceRange\":\"50,000원~200,000원\",\"currenciesAccepted\":\"KRW\",\"operator\":{\"@type\":\"Organization\",\"name\":\"안도마을협동조합\"},\"sameAs\":[\"https://map.naver.com/p/entry/place/1255720076\"]}"}}]
-9:["$","script","script-0",{"src":"/_next/static/chunks/2t3gm5oo9je8u.js","async":true}]
-a:["$","script","script-1",{"src":"/_next/static/chunks/1qr4glwb-hy7s.js","async":true}]
-b:["$","$L1e",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
-17:true
-1f:null
-d:300
-d:C
-16:0
-15:"$undefined"
-c:"$undefined"
+5:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1b"}}]
+6:["$","$15",null,{"children":["$","$L1e",null,{"page":"main"}]}]
+7:["$","$L1f",null,{}]
+8:["$","$L20",null,{}]
+9:["$","$L21",null,{}]
+a:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Campground\",\"@id\":\"https://andocamping.nammyeon.kr/#campground\",\"name\":\"안도 기러기캠핑장\",\"url\":\"https://andocamping.nammyeon.kr/\",\"image\":\"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg\",\"description\":\"여수 남면 안도의 섬 캠핑장입니다. 안도마을협동조합이 운영하고, 데크 사이트 11면과 기러기 펜션 3개 동이 있습니다.\",\"telephone\":\"061-662-6664\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"KR\",\"addressRegion\":\"전라남도\",\"addressLocality\":\"여수시\",\"streetAddress\":\"남면 안도해변길 65\"},\"checkinTime\":\"14:00\",\"checkoutTime\":\"11:00\",\"priceRange\":\"50,000원~200,000원\",\"currenciesAccepted\":\"KRW\",\"operator\":{\"@type\":\"Organization\",\"name\":\"안도마을협동조합\"},\"sameAs\":[\"https://map.naver.com/p/entry/place/1255720076\"]}"}}]
+b:["$","script","script-0",{"src":"/_next/static/chunks/0gyhkv24xg-mx.js","async":true}]
+c:["$","script","script-1",{"src":"/_next/static/chunks/3dzjsdzlbs1lx.js","async":true}]
+d:["$","$L22",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+19:true
+23:null
+f:300
+f:C
+18:0
+17:"$undefined"
+e:"$undefined"
