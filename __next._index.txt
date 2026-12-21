@@ -1,16 +1,17 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/1qyvhd5z8_33h.js"
-3:I[65403,["$2"],"default"]
-4:I[67093,["$2"],"default"]
-5:I[86402,["$2"],"default"]
-6:I[99906,["$2"],"default"]
-7:I[39756,["$2"],"default"]
-8:"/_next/static/chunks/0gk-jx_339x7j.js"
-9:I[58298,["$2","$8"],"default"]
-a:I[37457,["$2"],"default"]
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
+3:"/_next/static/chunks/2aseow9cz27wz.js"
+4:I[65403,["$2","$3"],"default"]
+5:I[67093,["$2","$3"],"default"]
+6:I[86402,["$2","$3"],"default"]
+7:I[99906,["$2","$3"],"default"]
+8:I[39756,["$2","$3"],"default"]
+9:"/_next/static/chunks/0gk-jx_339x7j.js"
+a:I[58298,["$2","$3","$9"],"default"]
+b:I[37457,["$2","$3"],"default"]
 :HL["/_next/static/chunks/2ubaj9qt8ckjw.css","style"]
 :HL["/_next/static/chunks/3lzrt6mu7pm4o.css","style"]
-b:T2b58,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+c:T2b58,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
 <div style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
 <!-- 공통 상단 메뉴: 넓은 화면은 가로 메뉴, 좁은 화면은 메뉴 단추 -->
@@ -69,15 +70,16 @@ a.appendChild(el("span",{"aria-hidden":"true"},"→"));return a}
 var u=root.querySelector('[data-slot="util"]');if(u)u.replaceChildren(account(el("div",{"class":"site-util"})));
 var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div",{"class":"site-mobile-top"}));if(admin)t.appendChild(sw(true));m.replaceChildren(t)}
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
-}catch(e){}})()</script>11:X
-0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ubaj9qt8ckjw.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3lzrt6mu7pm4o.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1qyvhd5z8_33h.js","async":true}]],["$","html",null,{"lang":"ko","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$9","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0gk-jx_339x7j.js","async":true}]],"template":["$","$La",null,{}],"notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$b"}}],"$Lc","$Ld","$Le",[]]}],[]]}]}],"$Lf"]}]}]]}],"p":"$@10","v":null,"s":"$11"}}},"a":"$@12","u":"$@13","b":"Z1knsMP3BzftyGuH8qOtv"}
-19:"$Sreact.suspense"
-1a:"/_next/static/chunks/0gyhkv24xg-mx.js"
-1b:"/_next/static/chunks/3dzjsdzlbs1lx.js"
-1c:I[57585,["$2","$1a","$1b"],"default"]
-1d:I[91901,["$2"],"default"]
-14:T529,<path transform="translate(40 40) scale(1)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(240 26) scale(0.7)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="5.714285714285714" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 70 q7 -7 14 0 q7 -7 14 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(200 150) rotate(-20) scale(1)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-8" cy="-2" r="1.8" fill="#1D2B4F"/></g><path d="M270 170 L272.1 137 Q277 108.8 299.4 110 Q324.6 111.2 335.8 140 L340 170 Z" fill="#A5DB8B" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 170 Q272.8 126 291 128 Q319 122 348 170 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>c:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"app in-site","children":[["$","header",null,{"className":"site-hero","data-ground":"sea","children":[["$","div",null,{"className":"site-hero-sky","children":["$","div",null,{"className":"site-hero-inner","children":[["$","div",null,{"className":"site-hero-copy","children":[["$","span",null,{"className":"site-hero-eyebrow","children":"안내"}],["$","h1",null,{"className":"site-hero-title","children":"페이지를 찾을 수 없습니다"}],["$","p",null,{"className":"site-hero-lead","children":"주소가 바뀌었거나 없는 페이지입니다. 아래에서 가고 싶은 곳을 골라 주세요."}],"$undefined","$undefined"]}],["$","div",null,{"className":"site-hero-deco","aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 340 170","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$14"}}]}]]}]}],[["$","div",null,{"className":"site-hero-sea","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-70 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-70 Z","fill":"#62C8EC","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}],["$","div",null,{"className":"site-hero-ground","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-105 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-105 Z","fill":"#FBE4AE","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}]]]}],["$","div",null,{"className":"wrap page-title-body","children":["$","section",null,{"className":"error-panel","role":"alert","aria-labelledby":"error-panel-title","children":[["$","img",null,{"src":"/assets/img/andori.png","alt":"","width":112,"height":146,"loading":"lazy"}],["$","div",null,{"className":"error-panel-copy","children":[["$","h2",null,{"id":"error-panel-title","children":"길을 잃었나 봐요"}],["$","p",null,{"children":"안도리가 길을 안내해 드릴게요. 처음 화면이나 사이트맵에서 다시 찾아 보세요."}],["$","div",null,{"className":"error-panel-actions","children":["$L15","$L16","$L17"]}]]}]]}]}]]}]}]
-18:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+}catch(e){}})()</script>13:X
+0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ubaj9qt8ckjw.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3lzrt6mu7pm4o.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2aseow9cz27wz.js","async":true}]],["$","html",null,{"lang":"ko","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0gk-jx_339x7j.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le","$Lf",[]]}],[]]}]}],"$L10","$L11"]}]}]]}],"p":"$@12","v":null,"s":"$13"}}},"a":"$@14","u":"$@15","b":"Ij5I_iE5VcHBzLBlQQCD0"}
+1b:"$Sreact.suspense"
+1c:"/_next/static/chunks/3qzyxhitrg3da.js"
+1d:"/_next/static/chunks/2cjjg9m72hrso.js"
+1e:I[57585,["$2","$3","$1c","$1d"],"default"]
+1f:I[91901,["$2","$3"],"default"]
+20:I[29442,["$2","$3"],"default"]
+16:T529,<path transform="translate(40 40) scale(1)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(240 26) scale(0.7)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="5.714285714285714" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 70 q7 -7 14 0 q7 -7 14 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(200 150) rotate(-20) scale(1)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-8" cy="-2" r="1.8" fill="#1D2B4F"/></g><path d="M270 170 L272.1 137 Q277 108.8 299.4 110 Q324.6 111.2 335.8 140 L340 170 Z" fill="#A5DB8B" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 170 Q272.8 126 291 128 Q319 122 348 170 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>d:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"app in-site","children":[["$","header",null,{"className":"site-hero","data-ground":"sea","children":[["$","div",null,{"className":"site-hero-sky","children":["$","div",null,{"className":"site-hero-inner","children":[["$","div",null,{"className":"site-hero-copy","children":[["$","span",null,{"className":"site-hero-eyebrow","children":"안내"}],["$","h1",null,{"className":"site-hero-title","children":"페이지를 찾을 수 없습니다"}],["$","p",null,{"className":"site-hero-lead","children":"주소가 바뀌었거나 없는 페이지입니다. 아래에서 가고 싶은 곳을 골라 주세요."}],"$undefined","$undefined"]}],["$","div",null,{"className":"site-hero-deco","aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 340 170","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$16"}}]}]]}]}],[["$","div",null,{"className":"site-hero-sea","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-70 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-70 Z","fill":"#62C8EC","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}],["$","div",null,{"className":"site-hero-ground","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-105 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-105 Z","fill":"#FBE4AE","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}]]]}],["$","div",null,{"className":"wrap page-title-body","children":["$","section",null,{"className":"error-panel","role":"alert","aria-labelledby":"error-panel-title","children":[["$","img",null,{"src":"/assets/img/andori.png","alt":"","width":112,"height":146,"loading":"lazy"}],["$","div",null,{"className":"error-panel-copy","children":[["$","h2",null,{"id":"error-panel-title","children":"길을 잃었나 봐요"}],["$","p",null,{"children":"안도리가 길을 안내해 드릴게요. 처음 화면이나 사이트맵에서 다시 찾아 보세요."}],["$","div",null,{"className":"error-panel-actions","children":["$L17","$L18","$L19"]}]]}]]}]}]]}]}]
+1a:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -137,18 +139,19 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <a href="#top" aria-label="맨 위로 가기" style="pointer-events:auto;position:absolute;right:28px;bottom:104px;width:54px;height:54px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#FFD54F;box-shadow:4px 4px 0 #1D2B4F;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 </div>
 </div>
-d:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$18"}}]
-e:["$","$19",null,{"children":["$","$L1c",null,{"page":"notfound"}]}]
-f:["$","$L1d",null,{}]
-1e:"/_next/static/chunks/2rv9nyky78kcu.js"
-1f:"/_next/static/chunks/1rdy4v05yb78j.js"
-20:"/_next/static/chunks/2yxxsdn5thh0s.js"
-21:I[22016,["$2","$1e","$1f","$20"],""]
-15:["$","$L21","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]
-16:["$","$L21","/sitemap/",{"href":"/sitemap/","children":"사이트맵 보기"}]
-17:["$","$L21","/faq/",{"href":"/faq/","children":"자주 묻는 질문"}]
-13:true
-11:300
-11:C
-12:0
-10:"$undefined"
+e:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1a"}}]
+f:["$","$1b",null,{"children":["$","$L1e",null,{"page":"notfound"}]}]
+10:["$","$L1f",null,{}]
+11:["$","$L20",null,{}]
+21:"/_next/static/chunks/2rv9nyky78kcu.js"
+22:"/_next/static/chunks/2yxxsdn5thh0s.js"
+23:"/_next/static/chunks/14yzgtggnwv6i.js"
+24:I[22016,["$2","$3","$21","$22","$23"],""]
+17:["$","$L24","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]
+18:["$","$L24","/sitemap/",{"href":"/sitemap/","children":"사이트맵 보기"}]
+19:["$","$L24","/faq/",{"href":"/faq/","children":"자주 묻는 질문"}]
+15:true
+13:300
+13:C
+14:0
+12:"$undefined"
