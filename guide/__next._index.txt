@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/3qfy96eoyh-ek.js"
-3:"/_next/static/chunks/2aseow9cz27wz.js"
+3:"/_next/static/chunks/0f71z-4xuqri3.js"
 4:I[65403,["$2","$3"],"default"]
 5:I[67093,["$2","$3"],"default"]
 6:I[86402,["$2","$3"],"default"]
@@ -10,10 +10,22 @@
 a:I[58298,["$2","$3","$9"],"default"]
 b:I[37457,["$2","$3"],"default"]
 :HL["/_next/static/chunks/2ubaj9qt8ckjw.css","style"]
-:HL["/_next/static/chunks/3lzrt6mu7pm4o.css","style"]
-c:T2b58,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+:HL["/_next/static/chunks/0aj5otcrvf7zy.css","style"]
+c:T3005,<script>(function(){try{
+var n=Date.now(),k=new Date(n+324e5),m=k.getUTCHours()*60+k.getUTCMinutes(),y=k.getUTCFullYear();
+var d=(Date.UTC(y,k.getUTCMonth(),k.getUTCDate())-Date.UTC(y,0,0))/864e5,h=(729-139*Math.cos(2*Math.PI*(d+10)/365))/2,w={},g=["overcast","rain","drizzle","sleet","snow"];
+var q=new URLSearchParams(location.search),p=q.get("weather");
+if(p&&g.concat("clear","cloudy").indexOf(p)>=0)w={k:p,s:q.get("strength"),n:q.has("night")?q.get("night")==="1":null};
+else{try{w=JSON.parse(localStorage.getItem("ando.sky")||"{}")||{}}catch(e){}
+var a=n-w.at;if(!(a>=0&&a<2592e5))w={};else if(a>=108e5)w.k=null}
+function f(v,o){return typeof v==="string"&&/^\d\d:\d\d/.test(v)?+v.slice(0,2)*60+ +v.slice(3,5):o}
+var c=g.indexOf(w.k)>=0,x=typeof w.n==="boolean"?w.n:m<f(w.r,749-h)||m>=f(w.t,749+h);
+var t=x?"night":!c?"day":w.s==="heavy"&&w.k!=="overcast"?"heavy":"gray",r=document.documentElement;
+r.setAttribute("data-sky",t);if(c)r.setAttribute("data-sky-sun-off","");
+var e=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<e.length;i++)e[i].content={"day":"#BFE6FF","night":"#7A96B2","gray":"#B5D9F1","heavy":"#B0D3EB"}[t];
+}catch(e){}})()</script><!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
-<div style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
+<div data-site-header="" style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
 <!-- 공통 상단 메뉴: 넓은 화면은 가로 메뉴, 좁은 화면은 메뉴 단추 -->
 <div class="site-header-inner">
 <div class="site-header-row">
@@ -71,7 +83,7 @@ var u=root.querySelector('[data-slot="util"]');if(u)u.replaceChildren(account(el
 var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div",{"class":"site-mobile-top"}));if(admin)t.appendChild(sw(true));m.replaceChildren(t)}
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
 }catch(e){}})()</script>13:X
-0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ubaj9qt8ckjw.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3lzrt6mu7pm4o.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2aseow9cz27wz.js","async":true}]],["$","html",null,{"lang":"ko","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0gk-jx_339x7j.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le","$Lf",[]]}],[]]}]}],"$L10","$L11"]}]}]]}],"p":"$@12","v":null,"s":"$13"}}},"a":"$@14","u":"$@15","b":"Ij5I_iE5VcHBzLBlQQCD0"}
+0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ubaj9qt8ckjw.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0aj5otcrvf7zy.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0f71z-4xuqri3.js","async":true}]],["$","html",null,{"lang":"ko","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0gk-jx_339x7j.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le","$Lf",[]]}],[]]}]}],"$L10","$L11"]}]}]]}],"p":"$@12","v":null,"s":"$13"}}},"a":"$@14","u":"$@15","b":"ePGD33gpTtVPhRavpamvB"}
 1b:"$Sreact.suspense"
 1c:"/_next/static/chunks/3s0g2bwiso8_i.js"
 1d:"/_next/static/chunks/14yzgtggnwv6i.js"

@@ -1,6 +1,6 @@
 2:"$Sreact.fragment"
 3:"/_next/static/chunks/3qfy96eoyh-ek.js"
-4:"/_next/static/chunks/2aseow9cz27wz.js"
+4:"/_next/static/chunks/0f71z-4xuqri3.js"
 5:I[39756,["$3","$4"],"default"]
 6:I[37457,["$3","$4"],"default"]
 13:"ViewportBoundary"
@@ -12,9 +12,21 @@
 8:X
 8:C
 9:X
-b:T2b9f,<!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+b:T304c,<script>(function(){try{
+var n=Date.now(),k=new Date(n+324e5),m=k.getUTCHours()*60+k.getUTCMinutes(),y=k.getUTCFullYear();
+var d=(Date.UTC(y,k.getUTCMonth(),k.getUTCDate())-Date.UTC(y,0,0))/864e5,h=(729-139*Math.cos(2*Math.PI*(d+10)/365))/2,w={},g=["overcast","rain","drizzle","sleet","snow"];
+var q=new URLSearchParams(location.search),p=q.get("weather");
+if(p&&g.concat("clear","cloudy").indexOf(p)>=0)w={k:p,s:q.get("strength"),n:q.has("night")?q.get("night")==="1":null};
+else{try{w=JSON.parse(localStorage.getItem("ando.sky")||"{}")||{}}catch(e){}
+var a=n-w.at;if(!(a>=0&&a<2592e5))w={};else if(a>=108e5)w.k=null}
+function f(v,o){return typeof v==="string"&&/^\d\d:\d\d/.test(v)?+v.slice(0,2)*60+ +v.slice(3,5):o}
+var c=g.indexOf(w.k)>=0,x=typeof w.n==="boolean"?w.n:m<f(w.r,749-h)||m>=f(w.t,749+h);
+var t=x?"night":!c?"day":w.s==="heavy"&&w.k!=="overcast"?"heavy":"gray",r=document.documentElement;
+r.setAttribute("data-sky",t);if(c)r.setAttribute("data-sky-sun-off","");
+var e=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<e.length;i++)e[i].content={"day":"#BFE6FF","night":"#7A96B2","gray":"#B5D9F1","heavy":"#B0D3EB"}[t];
+}catch(e){}})()</script><!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
-<div style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
+<div data-site-header="" style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
 <!-- 공통 상단 메뉴: 넓은 화면은 가로 메뉴, 좁은 화면은 메뉴 단추 -->
 <div class="site-header-inner">
 <div class="site-header-row">
@@ -73,7 +85,7 @@ var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
 }catch(e){}})()</script>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$b"}}],"$Lc","$Ld","$Le",[]]}],["$Lf","$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
 1:[["children",{"s":"price","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"이용 요금 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"안도 기러기캠핑장의 1박 요금과 성수기 기간, 환불 규정을 안내합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/price/"}],["$","meta","4",{"property":"og:title","content":"이용 요금 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"안도 기러기캠핑장의 1박 요금과 성수기 기간, 환불 규정을 안내합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/price/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"이용 요금 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"안도 기러기캠핑장의 1박 요금과 성수기 기간, 환불 규정을 안내합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L18","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"Ij5I_iE5VcHBzLBlQQCD0"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"이용 요금 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"안도 기러기캠핑장의 1박 요금과 성수기 기간, 환불 규정을 안내합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/price/"}],["$","meta","4",{"property":"og:title","content":"이용 요금 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"안도 기러기캠핑장의 1박 요금과 성수기 기간, 환불 규정을 안내합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/price/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"이용 요금 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"안도 기러기캠핑장의 1박 요금과 성수기 기간, 환불 규정을 안내합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","$L18","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"ePGD33gpTtVPhRavpamvB"}
 1e:"/_next/static/chunks/0-ws2jq9p91qz.js"
 1f:"/_next/static/chunks/2cjjg9m72hrso.js"
 20:I[57585,["$3","$4","$1e","$1f"],"default"]
