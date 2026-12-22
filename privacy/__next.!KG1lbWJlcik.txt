@@ -72,9 +72,9 @@ var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
 }catch(e){}})()</script>8:X
 1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/24wwwmvp-vwfd.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2cjjg9m72hrso.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6",[]]}]]}],"p":"$@7","v":null,"s":"$8"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@9","u":"$@a","b":"ePGD33gpTtVPhRavpamvB"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@9","u":"$@a","b":"KHRO-iMM36QNSb-cdsOJr"}
 b:"/_next/static/chunks/3qfy96eoyh-ek.js"
-c:"/_next/static/chunks/0f71z-4xuqri3.js"
+c:"/_next/static/chunks/3qfozg_57g7hi.js"
 d:"/_next/static/chunks/24wwwmvp-vwfd.js"
 e:"/_next/static/chunks/2cjjg9m72hrso.js"
 f:I[37001,["$b","$c","$d","$e"],"default"]
