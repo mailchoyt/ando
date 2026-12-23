@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
 3:"/_next/static/chunks/3qfy96eoyh-ek.js"
-4:"/_next/static/chunks/2g73ffaz-e2ev.js"
+4:"/_next/static/chunks/1rtm30jd9l8og.js"
 5:I[39756,["$3","$4"],"default"]
 6:I[37457,["$3","$4"],"default"]
-15:"ViewportBoundary"
-16:I[97367,["$3","$4"],"$15"]
-17:"MetadataBoundary"
-18:I[97367,["$3","$4"],"$17"]
-19:"$Sreact.suspense"
-1a:I[27201,["$3","$4"],"IconMark"]
+16:"ViewportBoundary"
+17:I[97367,["$3","$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$3","$4"],"IconMark"]
 8:X
 8:C
 9:X
-b:T304c,<script>(function(){try{
+b:T3608,<script>(function(){try{
 var n=Date.now(),k=new Date(n+324e5),m=k.getUTCHours()*60+k.getUTCMinutes(),y=k.getUTCFullYear();
 var d=(Date.UTC(y,k.getUTCMonth(),k.getUTCDate())-Date.UTC(y,0,0))/864e5,h=(729-139*Math.cos(2*Math.PI*(d+10)/365))/2,w={},g=["overcast","rain","drizzle","sleet","snow"];
 var q=new URLSearchParams(location.search),p=q.get("weather");
@@ -24,6 +24,13 @@ var c=g.indexOf(w.k)>=0,x=typeof w.n==="boolean"?w.n:m<f(w.r,749-h)||m>=f(w.t,74
 var t=x?"night":!c?"day":w.s==="heavy"&&w.k!=="overcast"?"heavy":"gray",r=document.documentElement;
 r.setAttribute("data-sky",t);if(c)r.setAttribute("data-sky-sun-off","");
 var e=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<e.length;i++)e[i].content={"day":"#BFE6FF","night":"#7A96B2","gray":"#B5D9F1","heavy":"#B0D3EB"}[t];
+}catch(e){}})()</script><script>(function(){try{
+var n=navigator,u=n.userAgent,ios=/iPhone|iPod|iPad/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1,pc=!ios&&!/Android/.test(u);
+if(pc&&!/Chrome\//.test(u))return;
+if(n.standalone||matchMedia("(display-mode: standalone)").matches)return;
+var r=document.documentElement,show=function(){r.setAttribute("data-install",pc?"pc":"")};show();
+if(!ios)addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__installPrompt=e;show()});
+addEventListener("appinstalled",function(){window.__installPrompt=null;r.removeAttribute("data-install")});
 }catch(e){}})()</script><!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
 <div data-site-header="" style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
@@ -38,6 +45,8 @@ var e=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<e.leng
 <summary>예약 안내</summary><div class="site-nav-links"><a href="/price/">이용 요금</a><a href="/reserve/">예약 안내</a></div></details><div class="site-board-nav" data-slot="desktop-boards"></div></nav>
 <div class="site-header-utility" data-slot="util"></div>
 </div>
+<!-- 홈 화면에 추가: 휴대폰·태블릿과 PC 크롬·엣지에서만 보임(lib/install.ts). 그림은 휴대폰/모니터 두 가지 -->
+<button type="button" class="site-install-button" data-install-open="" aria-label="홈 화면이나 바탕화면에 추가" title="홈 화면이나 바탕화면에 추가"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="site-install-phone"><path d="M14 2.500H8A2.500 2.500 0 0 0 5.500 5v14A2.500 2.500 0 0 0 8 21.500h8a2.500 2.500 0 0 0 2.500-2.500v-6"/><path d="M10.500 18.200h3M19 2.500v7M15.500 6h7"/></g><g class="site-install-pc"><path d="M12 4H4.500A2 2 0 0 0 2.500 6v9a2 2 0 0 0 2 2h15a2 2 0 0 0 2-2v-2"/><path d="M12 17v3.500M8 20.500h8M18.500 2.500v7M15 6h7"/></g></svg></button>
 <a class="site-booking-link" href="https://map.naver.com/p/entry/place/1255720076?placePath=%2Fbooking" target="_blank" rel="noopener" aria-label="예약하기 (네이버 예약, 새 창)">예약하기 <span aria-hidden="true">↗</span></a>
 <div class="site-header-switch" data-slot="site-switch"></div><div class="site-header-menu-button">
 <button type="button" class="site-menu-toggle" aria-label="메뉴 열고 닫기" data-act="toggleMenu">
@@ -83,19 +92,20 @@ a.appendChild(el("span",{"aria-hidden":"true"},"→"));return a}
 var u=root.querySelector('[data-slot="util"]');if(u)u.replaceChildren(account(el("div",{"class":"site-util"})));
 var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div",{"class":"site-mobile-top"}));if(admin)t.appendChild(sw(true));m.replaceChildren(t)}
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
-}catch(e){}})()</script>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$b"}}],"$Lc","$Ld","$Le",[]]}],["$Lf","$L10","$L11","$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+}catch(e){}})()</script>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$b"}}],"$Lc","$Ld","$Le","$Lf",[]]}],["$L10","$L11","$L12","$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
 1:[["children",{"s":"guide","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"이용 안내 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"입실·퇴실 시간과 기준 인원, 매너 타임, 캠핑장에서 지켜야 할 이용 수칙을 안내합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/guide/"}],["$","meta","4",{"property":"og:title","content":"이용 안내 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"입실·퇴실 시간과 기준 인원, 매너 타임, 캠핑장에서 지켜야 할 이용 수칙을 안내합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/guide/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"이용 안내 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"입실·퇴실 시간과 기준 인원, 매너 타임, 캠핑장에서 지켜야 할 이용 수칙을 안내합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png?v=2"}],["$","$L1a","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"LGTD_n0gnWyVayL9Hx0rQ"}
-1e:"/_next/static/chunks/3s0g2bwiso8_i.js"
-1f:"/_next/static/chunks/14yzgtggnwv6i.js"
-20:"/_next/static/chunks/4053z20_-345c.js"
-21:I[57783,["$3","$4","$1e","$1f","$20"],"default"]
-22:I[22016,["$3","$4","$1e","$1f","$20"],""]
-27:I[57585,["$3","$4","$1e","$1f","$20"],"default"]
-28:I[97367,["$3","$4"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"이용 안내 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"입실·퇴실 시간과 기준 인원, 매너 타임, 캠핑장에서 지켜야 할 이용 수칙을 안내합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/guide/"}],["$","meta","4",{"property":"og:title","content":"이용 안내 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"입실·퇴실 시간과 기준 인원, 매너 타임, 캠핑장에서 지켜야 할 이용 수칙을 안내합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/guide/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"이용 안내 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"입실·퇴실 시간과 기준 인원, 매너 타임, 캠핑장에서 지켜야 할 이용 수칙을 안내합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png?v=2"}],["$","$L1b","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"a":"$@1d","u":"$@1e","b":"wIySUJAb5OBETwgEgHWWn"}
+1f:"/_next/static/chunks/3hu73fbksp9br.js"
+20:"/_next/static/chunks/1swmeq7tlyfug.js"
+21:"/_next/static/chunks/4053z20_-345c.js"
+22:I[57783,["$3","$4","$1f","$20","$21"],"default"]
+23:I[22016,["$3","$4","$1f","$20","$21"],""]
+28:I[57585,["$3","$4","$1f","$20","$21"],"default"]
+29:I[59305,["$3","$4","$1f","$20","$21"],"default"]
+2a:I[97367,["$3","$4"],"OutletBoundary"]
 :HL["/_next/static/chunks/35z28w8rgrmgt.css","style"]
-c:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","$L21",null,{"englishGuide":["$","div",null,{"className":"P1C7Yq_content","children":[["$","h2",null,{"id":"english-guide-heading","children":"English Visitor Guide"}],["$","section",null,{"id":"ferry","className":"P1C7Yq_card","aria-labelledby":"ferry-heading","children":[["$","h3",null,{"id":"ferry-heading","children":"Getting here by ferry"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","p",null,{"children":"Take a ferry to Yeocheon Port on Geumodo Island. From Yeocheon Port, drive about 20 minutes and cross Ando Bridge to reach the campground."}],["$","ul",null,{"children":[["$","li",null,{"children":[["$","strong",null,{"children":"From Singi Port (Dolsan)"}]," ",["$","span",null,{"lang":"ko","children":"(돌산 신기항)"}]," — about 25 minutes by ferry."]}],["$","li",null,{"children":[["$","strong",null,{"children":"From Yeosu Coastal Passenger Terminal"}]," ",["$","span",null,{"lang":"ko","children":"(여수연안여객선터미널)"}]," — about one hour by ferry."]}]]}],["$","p",null,{"className":"P1C7Yq_notice","children":[["$","strong",null,{"children":"Check the ferry schedule before booking your campsite."}]," Schedules vary with the season and weather. Advance booking for passengers and vehicles varies by route and travel date. Check availability and vehicle boarding procedures with the ferry operator before you leave. Bring your passport or other valid photo ID; it is required for boarding."]}],["$","div",null,{"className":"P1C7Yq_actions","children":[["$","a",null,{"href":"https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship","hrefLang":"ko","children":"Ferry timetable (Korean)"}],["$","a",null,{"href":"tel:+82616668092","children":"Ferry operator +82 61-666-8092"}]]}]]}]]}],["$","section",null,{"id":"booking","className":"P1C7Yq_card","aria-labelledby":"booking-heading","children":[["$","h3",null,{"id":"booking-heading","children":"Booking and arrival"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","p",null,{"children":"Choose your dates and book through Naver Booking. The person named on the reservation must be present at check-in."}],["$","dl",null,{"className":"P1C7Yq_times","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Check-in"}],["$","dd",null,{"children":"From 2:00 p.m."}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Check-out"}],["$","dd",null,{"children":"By 11:00 a.m. the next day"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Quiet hours"}],["$","dd",null,{"children":"10:00 p.m.–7:00 a.m."}]]}]]}],["$","p",null,{"children":"All times are Korea Standard Time. No one may enter or leave the campground after 11:00 p.m."}],["$","div",null,{"className":"P1C7Yq_actions","children":[["$","a",null,{"className":"P1C7Yq_primary","href":"https://map.naver.com/p/entry/place/1255720076?placePath=%2Fbooking","children":"Book on Naver Booking"}],["$","$L22",null,{"href":"/price/","hrefLang":"ko","children":"Rates and cancellation policy (Korean)"}]]}]]}]]}],["$","section",null,{"id":"rules","className":"P1C7Yq_card","aria-labelledby":"rules-heading","children":[["$","h3",null,{"id":"rules-heading","children":"Campground rules"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","ul",null,{"children":[["$","li",null,{"children":"The standard booking is for one family of up to four people (two adults and two children). Families with multiple children in the same household can qualify for an exception by bringing a resident registration certificate. Please keep to the number of guests on your reservation."}],["$","li",null,{"children":"Pets, visitors who are not on the reservation, and visitors’ vehicles are not allowed."}],["$","li",null,{"children":"Smoking and fireworks are not allowed anywhere in the campground, and fire pits may not be used on the wooden decks. Never use charcoal, stoves, or burners inside a tent: they can cause carbon monoxide poisoning."}],["$","li",null,{"children":"Keep the combined power draw of devices used inside your tent at 600 W or less. High-wattage appliances are prohibited."}],["$","li",null,{"children":"Park beside your assigned campsite and sort food waste and recyclables into the designated bins."}]]}],"$L23"]}]]}],"$L24"]}],"children":"$L25"}]}]
-26:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+c:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","$L22",null,{"englishGuide":["$","div",null,{"className":"P1C7Yq_content","children":[["$","h2",null,{"id":"english-guide-heading","children":"English Visitor Guide"}],["$","section",null,{"id":"ferry","className":"P1C7Yq_card","aria-labelledby":"ferry-heading","children":[["$","h3",null,{"id":"ferry-heading","children":"Getting here by ferry"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","p",null,{"children":"Take a ferry to Yeocheon Port on Geumodo Island. From Yeocheon Port, drive about 20 minutes and cross Ando Bridge to reach the campground."}],["$","ul",null,{"children":[["$","li",null,{"children":[["$","strong",null,{"children":"From Singi Port (Dolsan)"}]," ",["$","span",null,{"lang":"ko","children":"(돌산 신기항)"}]," — about 25 minutes by ferry."]}],["$","li",null,{"children":[["$","strong",null,{"children":"From Yeosu Coastal Passenger Terminal"}]," ",["$","span",null,{"lang":"ko","children":"(여수연안여객선터미널)"}]," — about one hour by ferry."]}]]}],["$","p",null,{"className":"P1C7Yq_notice","children":[["$","strong",null,{"children":"Check the ferry schedule before booking your campsite."}]," Schedules vary with the season and weather. Advance booking for passengers and vehicles varies by route and travel date. Check availability and vehicle boarding procedures with the ferry operator before you leave. Bring your passport or other valid photo ID; it is required for boarding."]}],["$","div",null,{"className":"P1C7Yq_actions","children":[["$","a",null,{"href":"https://www.yeosu.go.kr/tour/information/trafficinfo/traffic/ship","hrefLang":"ko","children":"Ferry timetable (Korean)"}],["$","a",null,{"href":"tel:+82616668092","children":"Ferry operator +82 61-666-8092"}]]}]]}]]}],["$","section",null,{"id":"booking","className":"P1C7Yq_card","aria-labelledby":"booking-heading","children":[["$","h3",null,{"id":"booking-heading","children":"Booking and arrival"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","p",null,{"children":"Choose your dates and book through Naver Booking. The person named on the reservation must be present at check-in."}],["$","dl",null,{"className":"P1C7Yq_times","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Check-in"}],["$","dd",null,{"children":"From 2:00 p.m."}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Check-out"}],["$","dd",null,{"children":"By 11:00 a.m. the next day"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Quiet hours"}],["$","dd",null,{"children":"10:00 p.m.–7:00 a.m."}]]}]]}],["$","p",null,{"children":"All times are Korea Standard Time. No one may enter or leave the campground after 11:00 p.m."}],["$","div",null,{"className":"P1C7Yq_actions","children":[["$","a",null,{"className":"P1C7Yq_primary","href":"https://map.naver.com/p/entry/place/1255720076?placePath=%2Fbooking","children":"Book on Naver Booking"}],["$","$L23",null,{"href":"/price/","hrefLang":"ko","children":"Rates and cancellation policy (Korean)"}]]}]]}]]}],["$","section",null,{"id":"rules","className":"P1C7Yq_card","aria-labelledby":"rules-heading","children":[["$","h3",null,{"id":"rules-heading","children":"Campground rules"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","ul",null,{"children":[["$","li",null,{"children":"The standard booking is for one family of up to four people (two adults and two children). Families with multiple children in the same household can qualify for an exception by bringing a resident registration certificate. Please keep to the number of guests on your reservation."}],["$","li",null,{"children":"Pets, visitors who are not on the reservation, and visitors’ vehicles are not allowed."}],["$","li",null,{"children":"Smoking and fireworks are not allowed anywhere in the campground, and fire pits may not be used on the wooden decks. Never use charcoal, stoves, or burners inside a tent: they can cause carbon monoxide poisoning."}],["$","li",null,{"children":"Keep the combined power draw of devices used inside your tent at 600 W or less. High-wattage appliances are prohibited."}],["$","li",null,{"children":"Park beside your assigned campsite and sort food waste and recyclables into the designated bins."}]]}],"$L24"]}]]}],"$L25"]}],"children":"$L26"}]}]
+27:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -155,18 +165,19 @@ c:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","$L21",null
 <a href="#top" aria-label="맨 위로 가기" style="pointer-events:auto;position:absolute;right:28px;bottom:104px;width:54px;height:54px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#FFD54F;box-shadow:4px 4px 0 #1D2B4F;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 </div>
 </div>
-d:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$26"}}]
-e:["$","$19",null,{"children":["$","$L27",null,{"page":"rules"}]}]
-f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/35z28w8rgrmgt.css","precedence":"next"}]
-10:["$","script","script-0",{"src":"/_next/static/chunks/3s0g2bwiso8_i.js","async":true}]
-11:["$","script","script-1",{"src":"/_next/static/chunks/14yzgtggnwv6i.js","async":true}]
-12:["$","script","script-2",{"src":"/_next/static/chunks/4053z20_-345c.js","async":true}]
-13:["$","$L28",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
-1d:true
+d:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$27"}}]
+e:["$","$1a",null,{"children":["$","$L28",null,{"page":"rules"}]}]
+f:["$","$L29",null,{}]
+10:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/35z28w8rgrmgt.css","precedence":"next"}]
+11:["$","script","script-0",{"src":"/_next/static/chunks/3hu73fbksp9br.js","async":true}]
+12:["$","script","script-1",{"src":"/_next/static/chunks/1swmeq7tlyfug.js","async":true}]
+13:["$","script","script-2",{"src":"/_next/static/chunks/4053z20_-345c.js","async":true}]
+14:["$","$L2a",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+1e:true
 9:300
-23:["$","div",null,{"className":"P1C7Yq_actions","children":["$","$L22",null,{"href":"/amenities/","hrefLang":"ko","children":"Nearby shops and clinics (Korean)"}]}]
-24:["$","section",null,{"id":"contact","className":"P1C7Yq_card","aria-labelledby":"contact-heading","children":[["$","h3",null,{"id":"contact-heading","children":"Address and contact"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","address",null,{"children":["65 Andohaebyeon-gil, Nam-myeon, Yeosu-si, Jeollanam-do, South Korea",["$","br",null,{}],["$","span",null,{"lang":"ko","children":"전라남도 여수시 남면 안도해변길 65"}]]}],["$","p",null,{"children":["For fire or medical emergencies in South Korea, call ",["$","a",null,{"href":"tel:119","children":"119"}],"."]}],["$","div",null,{"className":"P1C7Yq_actions","children":[["$","a",null,{"href":"tel:+82616626664","children":"Campground +82 61-662-6664"}],["$","a",null,{"href":"https://map.naver.com/p/entry/place/1255720076","children":"Open in Naver Map"}]]}]]}]]}]
-2a:T5003,<!-- 파일명: guide.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 이용 안내 -->
+24:["$","div",null,{"className":"P1C7Yq_actions","children":["$","$L23",null,{"href":"/amenities/","hrefLang":"ko","children":"Nearby shops and clinics (Korean)"}]}]
+25:["$","section",null,{"id":"contact","className":"P1C7Yq_card","aria-labelledby":"contact-heading","children":[["$","h3",null,{"id":"contact-heading","children":"Address and contact"}],["$","div",null,{"className":"P1C7Yq_body","children":[["$","address",null,{"children":["65 Andohaebyeon-gil, Nam-myeon, Yeosu-si, Jeollanam-do, South Korea",["$","br",null,{}],["$","span",null,{"lang":"ko","children":"전라남도 여수시 남면 안도해변길 65"}]]}],["$","p",null,{"children":["For fire or medical emergencies in South Korea, call ",["$","a",null,{"href":"tel:119","children":"119"}],"."]}],["$","div",null,{"className":"P1C7Yq_actions","children":[["$","a",null,{"href":"tel:+82616626664","children":"Campground +82 61-662-6664"}],["$","a",null,{"href":"https://map.naver.com/p/entry/place/1255720076","children":"Open in Naver Map"}]]}]]}]]}]
+2c:T5003,<!-- 파일명: guide.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 이용 안내 -->
 <div style="background:#A5DB8B">
 <div style="max-width:1200px;margin:0 auto;box-sizing:border-box;padding:64px 32px 128px;display:flex;flex-direction:column;gap:56px">
 
@@ -280,10 +291,10 @@ f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/35z28w8rgrmgt
 </div>
 </div>
 </div>
-25:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$2a"}}]
-29:null
+26:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$2c"}}]
+2b:null
 9:C
-1c:0
+1d:0
 7:"$undefined"
-1b:"$undefined"
-14:"$undefined"
+1c:"$undefined"
+15:"$undefined"

@@ -1,18 +1,18 @@
 2:"$Sreact.fragment"
 3:"/_next/static/chunks/3qfy96eoyh-ek.js"
-4:"/_next/static/chunks/2g73ffaz-e2ev.js"
+4:"/_next/static/chunks/1rtm30jd9l8og.js"
 5:I[39756,["$3","$4"],"default"]
 6:I[37457,["$3","$4"],"default"]
-14:"ViewportBoundary"
-15:I[97367,["$3","$4"],"$14"]
-16:"MetadataBoundary"
-17:I[97367,["$3","$4"],"$16"]
-18:"$Sreact.suspense"
-19:I[27201,["$3","$4"],"IconMark"]
+15:"ViewportBoundary"
+16:I[97367,["$3","$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$3","$4"],"IconMark"]
 8:X
 8:C
 9:X
-b:T304c,<script>(function(){try{
+b:T3608,<script>(function(){try{
 var n=Date.now(),k=new Date(n+324e5),m=k.getUTCHours()*60+k.getUTCMinutes(),y=k.getUTCFullYear();
 var d=(Date.UTC(y,k.getUTCMonth(),k.getUTCDate())-Date.UTC(y,0,0))/864e5,h=(729-139*Math.cos(2*Math.PI*(d+10)/365))/2,w={},g=["overcast","rain","drizzle","sleet","snow"];
 var q=new URLSearchParams(location.search),p=q.get("weather");
@@ -24,6 +24,13 @@ var c=g.indexOf(w.k)>=0,x=typeof w.n==="boolean"?w.n:m<f(w.r,749-h)||m>=f(w.t,74
 var t=x?"night":!c?"day":w.s==="heavy"&&w.k!=="overcast"?"heavy":"gray",r=document.documentElement;
 r.setAttribute("data-sky",t);if(c)r.setAttribute("data-sky-sun-off","");
 var e=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<e.length;i++)e[i].content={"day":"#BFE6FF","night":"#7A96B2","gray":"#B5D9F1","heavy":"#B0D3EB"}[t];
+}catch(e){}})()</script><script>(function(){try{
+var n=navigator,u=n.userAgent,ios=/iPhone|iPod|iPad/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1,pc=!ios&&!/Android/.test(u);
+if(pc&&!/Chrome\//.test(u))return;
+if(n.standalone||matchMedia("(display-mode: standalone)").matches)return;
+var r=document.documentElement,show=function(){r.setAttribute("data-install",pc?"pc":"")};show();
+if(!ios)addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__installPrompt=e;show()});
+addEventListener("appinstalled",function(){window.__installPrompt=null;r.removeAttribute("data-install")});
 }catch(e){}})()</script><!-- 파일명: header.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 상단 메뉴 띠: 스크롤해도 화면 맨 위에 붙어 있음. 높이 94px 만큼 아래 내용 위에 겹쳐 놓음 -->
 <div data-site-header="" style="position:sticky;top:0;z-index:30;background:#BFE6FF;margin-bottom:-94px">
@@ -38,6 +45,8 @@ var e=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<e.leng
 <summary>예약 안내</summary><div class="site-nav-links"><a href="/price/">이용 요금</a><a href="/reserve/">예약 안내</a></div></details><div class="site-board-nav" data-slot="desktop-boards"></div></nav>
 <div class="site-header-utility" data-slot="util"></div>
 </div>
+<!-- 홈 화면에 추가: 휴대폰·태블릿과 PC 크롬·엣지에서만 보임(lib/install.ts). 그림은 휴대폰/모니터 두 가지 -->
+<button type="button" class="site-install-button" data-install-open="" aria-label="홈 화면이나 바탕화면에 추가" title="홈 화면이나 바탕화면에 추가"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="site-install-phone"><path d="M14 2.500H8A2.500 2.500 0 0 0 5.500 5v14A2.500 2.500 0 0 0 8 21.500h8a2.500 2.500 0 0 0 2.500-2.500v-6"/><path d="M10.500 18.200h3M19 2.500v7M15.500 6h7"/></g><g class="site-install-pc"><path d="M12 4H4.500A2 2 0 0 0 2.500 6v9a2 2 0 0 0 2 2h15a2 2 0 0 0 2-2v-2"/><path d="M12 17v3.500M8 20.500h8M18.500 2.500v7M15 6h7"/></g></svg></button>
 <a class="site-booking-link" href="https://map.naver.com/p/entry/place/1255720076?placePath=%2Fbooking" target="_blank" rel="noopener" aria-label="예약하기 (네이버 예약, 새 창)">예약하기 <span aria-hidden="true">↗</span></a>
 <div class="site-header-switch" data-slot="site-switch"></div><div class="site-header-menu-button">
 <button type="button" class="site-menu-toggle" aria-label="메뉴 열고 닫기" data-act="toggleMenu">
@@ -83,15 +92,16 @@ a.appendChild(el("span",{"aria-hidden":"true"},"→"));return a}
 var u=root.querySelector('[data-slot="util"]');if(u)u.replaceChildren(account(el("div",{"class":"site-util"})));
 var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div",{"class":"site-mobile-top"}));if(admin)t.appendChild(sw(true));m.replaceChildren(t)}
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
-}catch(e){}})()</script>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$b"}}],"$Lc","$Ld","$Le",["$Lf"]]}],["$L10","$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$9"}}]]
+}catch(e){}})()</script>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$b"}}],"$Lc","$Ld","$Le","$Lf",["$L10"]]}],["$L11","$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
 1:[["children",{"s":"character","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"캐릭터 안내 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"안도마을협동조합 로고와 캐릭터 안도리와 친구들, 안도 기러기캠핑장 로고를 소개합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/character/"}],["$","meta","4",{"property":"og:title","content":"캐릭터 안내 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"안도마을협동조합 로고와 캐릭터 안도리와 친구들, 안도 기러기캠핑장 로고를 소개합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/character/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"캐릭터 안내 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"안도마을협동조합 로고와 캐릭터 안도리와 친구들, 안도 기러기캠핑장 로고를 소개합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png?v=2"}],["$","$L19","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"LGTD_n0gnWyVayL9Hx0rQ"}
-1f:"/_next/static/chunks/0-ws2jq9p91qz.js"
-20:"/_next/static/chunks/2cjjg9m72hrso.js"
-21:I[57585,["$3","$4","$1f","$20"],"default"]
-22:I[79520,["$3","$4","$1f","$20"],""]
-23:I[97367,["$3","$4"],"OutletBoundary"]
-1d:T4ee54,<!-- 파일명: character.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BFE6FF"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"캐릭터 안내 | 안도 기러기캠핑장"}],["$","meta","1",{"name":"description","content":"안도마을협동조합 로고와 캐릭터 안도리와 친구들, 안도 기러기캠핑장 로고를 소개합니다."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://andocamping.nammyeon.kr/character/"}],["$","meta","4",{"property":"og:title","content":"캐릭터 안내 | 안도 기러기캠핑장"}],["$","meta","5",{"property":"og:description","content":"안도마을협동조합 로고와 캐릭터 안도리와 친구들, 안도 기러기캠핑장 로고를 소개합니다."}],["$","meta","6",{"property":"og:url","content":"https://andocamping.nammyeon.kr/character/"}],["$","meta","7",{"property":"og:site_name","content":"안도 기러기캠핑장"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"캐릭터 안내 | 안도 기러기캠핑장"}],["$","meta","16",{"name":"twitter:description","content":"안도마을협동조합 로고와 캐릭터 안도리와 친구들, 안도 기러기캠핑장 로고를 소개합니다."}],["$","meta","17",{"name":"twitter:image","content":"https://andocamping.nammyeon.kr/assets/img/og-image-v2.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"안도 기러기캠핑장 · 안도마을협동조합"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/assets/img/favicon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/assets/img/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png?v=2"}],["$","$L1a","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"wIySUJAb5OBETwgEgHWWn"}
+20:"/_next/static/chunks/0h_yz_qokbzw7.js"
+21:"/_next/static/chunks/1swmeq7tlyfug.js"
+22:I[57585,["$3","$4","$20","$21"],"default"]
+23:I[59305,["$3","$4","$20","$21"],"default"]
+24:I[79520,["$3","$4","$20","$21"],""]
+25:I[97367,["$3","$4"],"OutletBoundary"]
+1e:T4ee54,<!-- 파일명: character.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 하늘: 페이지 제목 -->
 <div id="top" style="background:#BFE6FF;position:relative">
 <div aria-hidden="true" style="height:94px"></div>
@@ -238,8 +248,8 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 </svg>
 </div>
 </div>
-c:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1d"}}]}]
-1e:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+c:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1e"}}]}]
+1f:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -299,17 +309,18 @@ c:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null
 <a href="#top" aria-label="맨 위로 가기" style="pointer-events:auto;position:absolute;right:28px;bottom:104px;width:54px;height:54px;box-sizing:border-box;border:3px solid #1D2B4F;border-radius:50%;background:#FFD54F;box-shadow:4px 4px 0 #1D2B4F;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D2B4F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 </div>
 </div>
-d:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1e"}}]
-e:["$","$18",null,{"children":["$","$L21",null,{"page":"brand"}]}]
-f:["$","$L22","/assets/js/brand.js",{"src":"/assets/js/brand.js"}]
-10:["$","script","script-0",{"src":"/_next/static/chunks/0-ws2jq9p91qz.js","async":true}]
-11:["$","script","script-1",{"src":"/_next/static/chunks/2cjjg9m72hrso.js","async":true}]
-12:["$","$L23",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
-1c:true
+d:["$","div",null,{"className":"site-part","dangerouslySetInnerHTML":{"__html":"$1f"}}]
+e:["$","$19",null,{"children":["$","$L22",null,{"page":"brand"}]}]
+f:["$","$L23",null,{}]
+10:["$","$L24","/assets/js/brand.js",{"src":"/assets/js/brand.js"}]
+11:["$","script","script-0",{"src":"/_next/static/chunks/0h_yz_qokbzw7.js","async":true}]
+12:["$","script","script-1",{"src":"/_next/static/chunks/1swmeq7tlyfug.js","async":true}]
+13:["$","$L25",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+1d:true
 9:300
-24:null
+26:null
 9:C
-1b:0
+1c:0
 7:"$undefined"
-1a:"$undefined"
-13:"$undefined"
+1b:"$undefined"
+14:"$undefined"
