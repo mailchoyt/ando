@@ -80,12 +80,12 @@ var u=root.querySelector('[data-slot="util"]');if(u)u.replaceChildren(account(el
 var m=root.querySelector('[data-slot="mobile-top"]');if(m){var t=account(el("div",{"class":"site-mobile-top"}));if(admin)t.appendChild(sw(true));m.replaceChildren(t)}
 var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChildren(sw(false));
 }catch(e){}})()</script>9:X
-1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/1kjhqatiwmo8z.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/440o1xdtt5fre.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6","$L7",[]]}]]}],"p":"$@8","v":null,"s":"$9"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@a","u":"$@b","b":"Rsr3WtBuSUpalx3Sx_kZz"}
+1:[["children",{"s":"(member)","d":{"r":["$","$2","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/1kjhqatiwmo8z.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3bnjopedmi51p.js","async":true}]],["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4","$L5","$L6","$L7",[]]}]]}],"p":"$@8","v":null,"s":"$9"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"}},"a":"$@a","u":"$@b","b":"_OobQzi27cco0H0PgXbj_"}
 c:"/_next/static/chunks/3qfy96eoyh-ek.js"
-d:"/_next/static/chunks/19m9i_0daxu04.js"
+d:"/_next/static/chunks/3yhgw9qsbdesf.js"
 e:"/_next/static/chunks/1kjhqatiwmo8z.js"
-f:"/_next/static/chunks/440o1xdtt5fre.js"
+f:"/_next/static/chunks/3bnjopedmi51p.js"
 10:I[37001,["$c","$d","$e","$f"],"default"]
 11:I[39756,["$c","$d"],"default"]
 12:I[37457,["$c","$d"],"default"]
