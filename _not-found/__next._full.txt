@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/3qfy96eoyh-ek.js"
-3:"/_next/static/chunks/2b9icjmtz6u97.js"
+3:"/_next/static/chunks/19m9i_0daxu04.js"
 4:I[65403,["$2","$3"],"default"]
 5:I[67093,["$2","$3"],"default"]
 6:I[86402,["$2","$3"],"default"]
@@ -12,7 +12,7 @@ b:I[37457,["$2","$3"],"default"]
 19:"/_next/static/chunks/1avo4mj1r6iuz.js"
 1a:I[63491,["$2","$3","$19"],"default"]
 :HL["/_next/static/chunks/2ubaj9qt8ckjw.css","style"]
-:HL["/_next/static/chunks/3f4h7m7e4t9yj.css","style"]
+:HL["/_next/static/chunks/2fdwli3iy9yrl.css","style"]
 :HL["/fonts/gowun-dodum-head.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 c:T35c1,<script>(function(){try{
 var n=Date.now(),k=new Date(n+324e5),m=k.getUTCHours()*60+k.getUTCMinutes(),y=k.getUTCFullYear();
@@ -97,10 +97,10 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 }catch(e){}})()</script>15:X
 16:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L17","p":false,"v":null}}]]
 13:[["children",{"s":"/_not-found","h":512,"d":{"r":"$L14","p":false,"v":"$15"},"c":"$Q16"}]]
-0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ubaj9qt8ckjw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3f4h7m7e4t9yj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2b9icjmtz6u97.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0gk-jx_339x7j.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le","$Lf","$L10",[]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L11","$L12"]}]}]]}],"p":false,"v":null},"c":"$Q13"},"h":{"r":"$L18","p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b","$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"AOY6FwV4WAHzwMIB06JP3"}
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ubaj9qt8ckjw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2fdwli3iy9yrl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/19m9i_0daxu04.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0gk-jx_339x7j.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$c"}}],"$Ld","$Le","$Lf","$L10",[]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L11","$L12"]}]}]]}],"p":false,"v":null},"c":"$Q13"},"h":{"r":"$L18","p":false,"v":null}},"m":"$undefined","G":["$1a",["$L1b","$L1c"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Rsr3WtBuSUpalx3Sx_kZz"}
 22:"$Sreact.suspense"
 23:"/_next/static/chunks/1tsx6789owyw8.js"
-24:"/_next/static/chunks/12tgns_od_nzp.js"
+24:"/_next/static/chunks/440o1xdtt5fre.js"
 25:"/_next/static/chunks/2yxxsdn5thh0s.js"
 26:I[57585,["$2","$3","$23","$24","$25"],"default"]
 27:I[59305,["$2","$3","$23","$24","$25"],"default"]
@@ -111,7 +111,7 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 36:"MetadataBoundary"
 37:I[97367,["$2","$3"],"$36"]
 1d:T529,<path transform="translate(40 40) scale(1)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(240 26) scale(0.7)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="5.714285714285714" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 70 q7 -7 14 0 q7 -7 14 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(200 150) rotate(-20) scale(1)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-8" cy="-2" r="1.8" fill="#1D2B4F"/></g><path d="M270 170 L272.1 137 Q277 108.8 299.4 110 Q324.6 111.2 335.8 140 L340 170 Z" fill="#A5DB8B" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 170 Q272.8 126 291 128 Q319 122 348 170 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>d:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"app in-site","children":[["$","header",null,{"className":"site-hero","data-ground":"sea","data-compact":"$undefined","children":[["$","div",null,{"className":"site-hero-sky","children":["$","div",null,{"className":"site-hero-inner","children":[["$","div",null,{"className":"site-hero-copy","children":[["$","span",null,{"className":"site-hero-eyebrow","children":"안내"}],["$","h1",null,{"className":"site-hero-title","children":"페이지를 찾을 수 없습니다"}],["$","p",null,{"className":"site-hero-lead","children":"주소가 바뀌었거나 없는 페이지입니다. 아래에서 가고 싶은 곳을 골라 주세요."}],"$undefined","$undefined"]}],["$","div",null,{"className":"site-hero-deco","aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 340 170","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$1d"}}]}]]}]}],[["$","div",null,{"className":"site-hero-sea","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-70 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-70 Z","fill":"#62C8EC","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}],["$","div",null,{"className":"site-hero-ground","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-105 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-105 Z","fill":"#FBE4AE","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}]]]}],["$","div",null,{"className":"wrap page-title-body","children":["$","section",null,{"className":"error-panel","role":"alert","aria-labelledby":"error-panel-title","children":[["$","img",null,{"src":"/assets/img/andori.png","alt":"","width":112,"height":146,"loading":"lazy"}],["$","div",null,{"className":"error-panel-copy","children":[["$","h2",null,{"id":"error-panel-title","children":"길을 잃었나 봐요"}],["$","p",null,{"children":"안도리가 길을 안내해 드릴게요. 처음 화면이나 사이트맵에서 다시 찾아 보세요."}],["$","div",null,{"className":"error-panel-actions","children":["$L1e","$L1f","$L20"]}]]}]]}]}]]}]}]
-21:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+21:T6647,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -142,11 +142,11 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <template id="tpl-bot"><div style="align-self:flex-start;max-width:90%;background:#E8F6FF;border:2px solid #1D2B4F;border-radius:16px 16px 16px 4px;padding:8px 12px;font-size:15px;line-height:1.55"><span data-f="text" style="white-space:pre-wrap;word-break:break-word"></span><a data-f="link" href="" style="display:block;margin-top:6px;color:#1D2B4F;font-weight:700"></a></div></template>
 <x-if data-if="chatOpen" hidden>
 <section role="dialog" aria-label="안도리 문의 채팅" class="site-chat-panel">
-<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;background:#FFD54F;border-bottom:3px solid #1D2B4F;padding:10px 14px">
+<div class="site-chat-head">
 <span style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:18px;color:#1D2B4F">안도리에게 물어보세요</span>
 <button type="button" data-act="closeChat" aria-label="채팅 닫기" style="border:0;background:transparent;color:#1D2B4F;font-size:26px;line-height:1;cursor:pointer;padding:2px 6px">&times;</button>
 </div>
-<div id="chat-box" aria-live="polite" style="flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:12px;background:#ffffff">
+<div id="chat-box" aria-live="polite" style="flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px;background:#ffffff">
 <div style="align-self:flex-start;max-width:90%;background:#E8F6FF;border:2px solid #1D2B4F;border-radius:16px 16px 16px 4px;padding:8px 12px;font-size:15px;line-height:1.55">안녕하세요, 안도리예요! 캠핑장에 대해 궁금한 걸 물어봐 주세요.</div>
 <div style="display:flex;flex-wrap:wrap;gap:6px">
 <button type="button" data-act="chatAsk" data-q="배 시간이 어떻게 돼요?" style="border:2px solid #1D2B4F;background:#ffffff;border-radius:999px;padding:5px 11px;font-size:14px;color:#1D2B4F;cursor:pointer">배 시간</button>
@@ -155,8 +155,8 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <button type="button" data-act="chatAsk" data-q="환불 규정이 어떻게 돼요?" style="border:2px solid #1D2B4F;background:#ffffff;border-radius:999px;padding:5px 11px;font-size:14px;color:#1D2B4F;cursor:pointer">환불 규정</button>
 </div>
 </div>
-<p style="margin:0;padding:6px 12px;border-top:1px solid #D5DDEB;background:#F6F9FD;font-size:12px;line-height:1.45;color:#4A5878">안도리는 AI이므로 실수할 수 있습니다. (개인정보는 적지 마세요.)</p>
-<div style="display:flex;gap:8px;padding:10px 12px;border-top:3px solid #1D2B4F;background:#ffffff">
+<p class="site-chat-note">안도리는 AI이므로 실수할 수 있습니다. (개인정보는 적지 마세요.)</p>
+<div class="site-chat-foot">
 <input id="chat-input" type="text" maxlength="500" autocomplete="off" placeholder="궁금한 걸 적어 주세요" aria-label="질문 입력" style="flex:1 1 auto;min-width:0;box-sizing:border-box;border:2px solid #1D2B4F;border-radius:12px;padding:9px 12px;font-size:16px">
 <button type="button" data-act="chatSend" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;flex:0 0 auto;border:2px solid #1D2B4F;border-radius:12px;background:#1D2B4F;color:#ffffff;padding:0 16px;font-size:16px;cursor:pointer">보내기</button>
 </div>
@@ -260,7 +260,7 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 }catch(e){}})()</script>17:["$","$1","c",{"children":[["$","div",null,{"className":"site-root","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"본문 바로가기"}],["$","div",null,{"className":"site-part","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$2a"}}],"$L2b","$L2c","$L2d","$L2e",[]]}],["$L2f","$L30","$L31"],"$L32"]}]
 18:["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L34",null,{"children":"$L35"}],["$","$L37",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":"$L38"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
 1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ubaj9qt8ckjw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-1c:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3f4h7m7e4t9yj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1c:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2fdwli3iy9yrl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 39:I[22016,["$2","$3","$23","$24","$25"],""]
 3f:I[97367,["$2","$3"],"OutletBoundary"]
 15:C
@@ -268,7 +268,7 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 1f:["$","$L39","/sitemap/",{"href":"/sitemap/","className":"$undefined","children":"사이트맵 보기"}]
 20:["$","$L39","/faq/",{"href":"/faq/","className":"$undefined","children":"자주 묻는 질문"}]
 3a:T529,<path transform="translate(40 40) scale(1)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(240 26) scale(0.7)" d="M0 0 a14 14 0 0 1 26 -7 a16 16 0 0 1 28 9 a10 10 0 0 1 0 21 h-52 a10 10 0 0 1 -2 -23 z" fill="#ffffff" stroke="#1D2B4F" stroke-width="5.714285714285714" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 70 q7 -7 14 0 q7 -7 14 0" fill="none" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(200 150) rotate(-20) scale(1)"><path d="M13 0 l13 -9 v18 z" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="16" ry="9" fill="#FFB547" stroke="#1D2B4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-8" cy="-2" r="1.8" fill="#1D2B4F"/></g><path d="M270 170 L272.1 137 Q277 108.8 299.4 110 Q324.6 111.2 335.8 140 L340 170 Z" fill="#A5DB8B" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 170 Q272.8 126 291 128 Q319 122 348 170 Z" fill="#FFE3A3" stroke="#1D2B4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>2b:["$","div",null,{"id":"main-content","tabIndex":-1,"children":["$","main",null,{"className":"app in-site","children":[["$","header",null,{"className":"site-hero","data-ground":"sea","data-compact":"$undefined","children":[["$","div",null,{"className":"site-hero-sky","children":["$","div",null,{"className":"site-hero-inner","children":[["$","div",null,{"className":"site-hero-copy","children":[["$","span",null,{"className":"site-hero-eyebrow","children":"안내"}],["$","h1",null,{"className":"site-hero-title","children":"페이지를 찾을 수 없습니다"}],["$","p",null,{"className":"site-hero-lead","children":"주소가 바뀌었거나 없는 페이지입니다. 아래에서 가고 싶은 곳을 골라 주세요."}],"$undefined","$undefined"]}],["$","div",null,{"className":"site-hero-deco","aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 340 170","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$3a"}}]}]]}]}],[["$","div",null,{"className":"site-hero-sea","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-70 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-70 Z","fill":"#62C8EC","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}],["$","div",null,{"className":"site-hero-ground","children":["$","div",null,{"className":"site-hero-edge","aria-hidden":"true","children":["$","svg",null,{"width":"3360","height":"40","viewBox":"0 0 3360 40","aria-hidden":"true","children":["$","path",null,{"d":"M-105 22 q35 -22 70 0 t70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 70 0 V120 H-105 Z","fill":"#FBE4AE","stroke":"#1D2B4F","strokeWidth":"4","strokeLinejoin":"round"}]}]}]}]]]}],["$","div",null,{"className":"wrap page-title-body","children":["$","section",null,{"className":"error-panel","role":"alert","aria-labelledby":"error-panel-title","children":[["$","img",null,{"src":"/assets/img/andori.png","alt":"","width":112,"height":146,"loading":"lazy"}],["$","div",null,{"className":"error-panel-copy","children":[["$","h2",null,{"id":"error-panel-title","children":"길을 잃었나 봐요"}],["$","p",null,{"children":"안도리가 길을 안내해 드릴게요. 처음 화면이나 사이트맵에서 다시 찾아 보세요."}],["$","div",null,{"className":"error-panel-actions","children":["$L3b","$L3c","$L3d"]}]]}]]}]}]]}]}]
-3e:T6781,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
+3e:T6647,<!-- 파일명: footer.html | 용도: 사이트 본문 조각 | 용처: Next.js 사이트 | 메뉴: 공통 -->
 <!-- 푸터 -->
 <footer style="position:relative;background:#1D2B4F">
 <div aria-hidden="true" style="position:absolute;left:0;right:0;top:-34px;height:40px;overflow:hidden;pointer-events:none">
@@ -299,11 +299,11 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <template id="tpl-bot"><div style="align-self:flex-start;max-width:90%;background:#E8F6FF;border:2px solid #1D2B4F;border-radius:16px 16px 16px 4px;padding:8px 12px;font-size:15px;line-height:1.55"><span data-f="text" style="white-space:pre-wrap;word-break:break-word"></span><a data-f="link" href="" style="display:block;margin-top:6px;color:#1D2B4F;font-weight:700"></a></div></template>
 <x-if data-if="chatOpen" hidden>
 <section role="dialog" aria-label="안도리 문의 채팅" class="site-chat-panel">
-<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;background:#FFD54F;border-bottom:3px solid #1D2B4F;padding:10px 14px">
+<div class="site-chat-head">
 <span style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;font-size:18px;color:#1D2B4F">안도리에게 물어보세요</span>
 <button type="button" data-act="closeChat" aria-label="채팅 닫기" style="border:0;background:transparent;color:#1D2B4F;font-size:26px;line-height:1;cursor:pointer;padding:2px 6px">&times;</button>
 </div>
-<div id="chat-box" aria-live="polite" style="flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:12px;background:#ffffff">
+<div id="chat-box" aria-live="polite" style="flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px;background:#ffffff">
 <div style="align-self:flex-start;max-width:90%;background:#E8F6FF;border:2px solid #1D2B4F;border-radius:16px 16px 16px 4px;padding:8px 12px;font-size:15px;line-height:1.55">안녕하세요, 안도리예요! 캠핑장에 대해 궁금한 걸 물어봐 주세요.</div>
 <div style="display:flex;flex-wrap:wrap;gap:6px">
 <button type="button" data-act="chatAsk" data-q="배 시간이 어떻게 돼요?" style="border:2px solid #1D2B4F;background:#ffffff;border-radius:999px;padding:5px 11px;font-size:14px;color:#1D2B4F;cursor:pointer">배 시간</button>
@@ -312,8 +312,8 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 <button type="button" data-act="chatAsk" data-q="환불 규정이 어떻게 돼요?" style="border:2px solid #1D2B4F;background:#ffffff;border-radius:999px;padding:5px 11px;font-size:14px;color:#1D2B4F;cursor:pointer">환불 규정</button>
 </div>
 </div>
-<p style="margin:0;padding:6px 12px;border-top:1px solid #D5DDEB;background:#F6F9FD;font-size:12px;line-height:1.45;color:#4A5878">안도리는 AI이므로 실수할 수 있습니다. (개인정보는 적지 마세요.)</p>
-<div style="display:flex;gap:8px;padding:10px 12px;border-top:3px solid #1D2B4F;background:#ffffff">
+<p class="site-chat-note">안도리는 AI이므로 실수할 수 있습니다. (개인정보는 적지 마세요.)</p>
+<div class="site-chat-foot">
 <input id="chat-input" type="text" maxlength="500" autocomplete="off" placeholder="궁금한 걸 적어 주세요" aria-label="질문 입력" style="flex:1 1 auto;min-width:0;box-sizing:border-box;border:2px solid #1D2B4F;border-radius:12px;padding:9px 12px;font-size:16px">
 <button type="button" data-act="chatSend" style="font-family:'Gowun Dodum',sans-serif;font-weight:700;-webkit-text-stroke:0.024em;flex:0 0 auto;border:2px solid #1D2B4F;border-radius:12px;background:#1D2B4F;color:#ffffff;padding:0 16px;font-size:16px;cursor:pointer">보내기</button>
 </div>
@@ -332,7 +332,7 @@ var s=root.querySelector('[data-slot="site-switch"]');if(s&&admin)s.replaceChild
 2d:["$","$22",null,{"children":["$","$L26",null,{"page":"notfound"}]}]
 2e:["$","$L27",null,{}]
 2f:["$","script","script-0",{"src":"/_next/static/chunks/1tsx6789owyw8.js","async":true,"nonce":"$undefined"}]
-30:["$","script","script-1",{"src":"/_next/static/chunks/12tgns_od_nzp.js","async":true,"nonce":"$undefined"}]
+30:["$","script","script-1",{"src":"/_next/static/chunks/440o1xdtt5fre.js","async":true,"nonce":"$undefined"}]
 31:["$","script","script-2",{"src":"/_next/static/chunks/2yxxsdn5thh0s.js","async":true,"nonce":"$undefined"}]
 32:["$","$L3f",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@40"}]}]
 3b:["$","$L39","/",{"href":"/","className":"error-panel-primary","children":"처음 화면으로"}]
